@@ -1,0 +1,34 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "A Kneser–Tits counterexample of index E_{7,1}^{66} in characteristic zero",
+  "version": "1.0.0",
+  "publication_date": "2026-12-29",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    }
+  ],
+  "description": "<p>Let k = ℂ((a))((b))((c))((d)). We construct a simply connected group of Tits index E<sub>7,1</sub><sup>66</sup> with split Tits algebras whose Whitehead group is cyclic of order two over k(t) and k((t)). Extension of scalars induces an isomorphism between the two groups. A normalized product of six Clifford generators represents the nonzero class and already has order two in the Whitehead group over ℂ(a,b,c,d,t).</p><p>The derived Levi is the spin group of the twelve-dimensional form ⟨1, −t⟩ ⊗ ⟨a, b, ab, c, d, cd⟩. We prove that a rational proper similitude lifting to the Levi has equal residue signs at zero and infinity. Modifications of quadratic lattices along isotropic lines and maximal isotropic subspaces give the two-place identity and reduce the quotient to two constant block classes.</p>",
+  "language": "eng",
+  "keywords": [
+    "Kneser–Tits problem",
+    "Whitehead groups",
+    "Exceptional algebraic groups",
+    "R-equivalence",
+    "Quadratic forms",
+    "Half-spin groups"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25723419",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}
