@@ -29,6 +29,7 @@
 \newcommand{\SU}{\mathrm{SU}}
 \newcommand{\GL}{\mathrm{GL}}
 \newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\SK}{\operatorname{SK}_1}
 \newcommand{\sn}{\operatorname{sn}}
 \newcommand{\ord}{\operatorname{ord}}
 \newcommand{\diag}{\operatorname{diag}}
@@ -49,20 +50,28 @@
 \title{\LARGE A Kneser--Tits counterexample of index \(E_{7,1}^{66}\)\\[3pt]
 in characteristic zero}
 \author{Qian Peng\thanks{Corresponding author. Email: \texttt{qianpeng@student.unimelb.edu.au}} \and Peiwei Wu}
-\date{December 29, 2026}
+\date{December 28, 2026}
 
 \begin{document}
 \maketitle
 \begin{abstract}
-We construct a simply connected group of Tits index $E_{7,1}^{66}$ whose Whitehead
-group is cyclic of order two over both $k(t)$ and $k((t))$, where
-$k=\C((a))((b))((c))((d))$. Its derived Levi is the spin group of
+We construct a simply connected group $G$ of Tits index $E_{7,1}^{66}$
+with split Tits algebras whose Whitehead group over $\C(a,b,c,d,t)$
+is cyclic of order two. A product of six Clifford generators, normalized
+to have norm one, generates the quotient. It remains a generator over
+$k(t)$ and at both $0$ and $\infty$, where $k=\C((a))((b))((c))((d))$.
+The derived Levi is the spin group of
 $\langle1,-t\rangle\otimes\langle a,b,ab,c,d,cd\rangle$.
-A normalized product of six Clifford generators represents the nonzero
-class. We detect it by comparing residue signs at zero and infinity on a
-double cover of the proper similitude group. A factorization by modifications
-of quadratic lattices gives the comparison and the upper bound on the
-quotient. The class is already nontrivial over $\C(a,b,c,d,t)$.
+Modifications of quadratic lattices give an identity between
+residue signs at zero and infinity. Let $X$ be a smooth projective
+geometrically integral curve over $\C((a))((b))$ and replace $t$
+by a nonconstant function on $X$. A tuple of $G$-points over the
+completions of $k(X)$ at the closed points of $X_k$ lies in the
+closure of $G(k(X))$ if and only if its local Whitehead classes
+agree at the odd-degree points where the
+function has odd order. If there are $n>0$ such points, the closure
+has index $2^{n-1}$. These indices are unbounded even on the
+projective line.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -74,8 +83,9 @@ Write $G(F)^+$ for the subgroup they generate and put
 \[
                  W(G,F)=G(F)/G(F)^+ .
 \]
-Two exceptional indices illustrate how the central quotient of the
-anisotropic kernel affects this question. Both have derived kernel
+Platonov's examples in type $A$ give a negative answer in general
+\cite[\S\S1--2]{Gi}. Two exceptional indices illustrate the role of
+the centre of the anisotropic kernel. Both have derived kernel
 of type $D_6$. For $E_{8,2}^{66}$,
 Parimala, Tignol and Weiss proved generation over every field
 \cite[Theorem~1.2]{PTW}. We give a negative answer in relative rank one
@@ -84,8 +94,8 @@ for $E_{7,1}^{66}$, even with split Tits algebras.
 Put
 \[
 \begin{gathered}
- k=\C((a))((b))((c))((d)),\qquad
- K=k(t),\quad K_0=k((t)),\quad K_\infty=k((t^{-1})),\\
+ k'=\C(a,b,c,d),\qquad k=\C((a))((b))((c))((d)),\\
+ K'=k'(t),\qquad K=k(t),\qquad K_0=k((t)),\quad K_\infty=k((t^{-1})),\\
  \ph=\langle a,b,ab,c,d,cd\rangle,\qquad
  q(x,y)=\ph(x)-t\ph(y).
 \end{gathered}
@@ -94,35 +104,61 @@ Here and below $e_1,\ldots,e_{12}$ are the coordinate vectors for $q$,
 with Clifford convention $e_i^2=q(e_i)$.
 
 \begin{mainthm}\label{thm:main}
-Over $K'=\C(a,b,c,d,t)$ there is a group $G$ of index $E_{7,1}^{66}$ with a
-minimal parabolic whose derived Levi is $H=\Spin(q)$. The index is
-unchanged over $K$, $K_0$ and $K_\infty$. Extension of scalars induces
-an isomorphism
+There is a simply connected, absolutely almost simple group $G$ over
+$K'$ of index $E_{7,1}^{66}$ with split Tits algebras and a minimal
+parabolic with derived Levi $H=\Spin(q)$. The index is unchanged over
+$K,K_0,K_\infty$. For $v=0,\infty$ extension of scalars gives
+isomorphisms
 \[
-                 W(G,K)\ \xrightarrow{\ \sim\ }\ W(G,K_0)
-                     \ \simeq\ \Z/2 .
+       W(G,K')\ \xrightarrow{\ \sim\ }\ W(G,K)
+              \ \xrightarrow{\ \sim\ }\ W(G,K_v)\ \simeq\ \Z/2 .
 \]
 The image of
 \begin{equation}\label{eq:witness}
           u_*=(abcd)^{-1}e_1 e_2 e_3 e_4 e_5 e_6\in H(K')
 \end{equation}
-generates both groups. Its class in $W(G,K')$ has order two.
+generates each quotient.
 \end{mainthm}
 
-We do not compute the whole group over $K'$. In our companion preprint
-\cite[Theorems A, C--E]{PW} we give counterexamples for $E_{8,1}^{91}$
+The two completions detect precisely the same global class. In fact,
+among the completions at closed points of $\mathbb P^1_k$ only these
+two have a nontrivial Whitehead group. A tuple of local points is in
+the closure of $G(K)$ if and only if its classes at $0$ and $\infty$
+agree. For curves and functions defined over $\C((a))((b))$,
+Theorem~\ref{thm:curve} identifies the image in the product of
+the local quotients. It is diagonal on a set of places that can
+have any even cardinality. Gille studied specialization of weak
+approximation for anisotropic simply connected groups of type $E_7$
+\cite[Proposition~5.2.1 and Example~5.2.2]{G15}.
+Here the groups giving an obstruction are isotropic, and we
+compute the full defect at the closed points of the curve.
+
+For $f$ on the projective line over $\C((a))((b))$, even the
+nonvanishing of the global quotient is characterized by this set
+being nonempty (Corollary~\ref{cor:linecriterion}). There is also
+a simple test under monomial substitutions. The class survives precisely when
+the five exponent vectors are independent modulo two
+(Corollary~\ref{cor:monomial}).
+
+In our companion preprint
+\cite[Theorems A, C and E]{PW} we give counterexamples for $E_{8,1}^{91}$
 and $E_{8,1}^{133}$ and prove vanishing for $E_{7,1}^{66}$ when
 $\operatorname{char}F\ne2$ and $\cdtwo F\le3$. The present fields lie
-outside that range. Indeed the symbol
+outside that range and also outside the bound
+$\dim^{\mathrm{sep}}_2 F\le 2$ in \v{C}esnavi\v{c}ius's vanishing
+theorem for this index \cite[Theorem~7.1(iii)]{Ce}. Indeed the symbol
 $(a)\cup(b)\cup(c)\cup(d)\cup(t)$ in mod-two Galois cohomology restricts
 to a nonzero class over $K_0$, since successive residues at $t,d,c,b,a$
-give $1\in H^0(\C,\Z/2)$. The proof of Theorem~\ref{thm:main} is
+give $1\in H^0(\C,\Z/2)$. At infinity use $t^{-1}$ instead of $t$.
+The proof of Theorem~\ref{thm:main} is
 independent of those results.
 
 \subsection{Where the two indices differ}
 Let $S$ be a maximal split torus and $L=Z_G(S)$. In the rank-two
 calculation of \cite[\S4]{PTW}, $L/S$ is the adjoint $D_6$ group
-$\PGO^+(q)$. For an anisotropic twelve-dimensional form in $I^3$
+$\PGO^+(q)$. The end of that section also gives $R$-triviality
+for the \emph{adjoint} $E_7$ with trivial Tits algebras and vertex
+$1$ circled. For an anisotropic twelve-dimensional form in $I^3$
 in characteristic zero, the similarity factors are generated by
 squares and norms from quadratic extensions over which the form
 becomes hyperbolic. This gives $R$-triviality of its proper projective
@@ -135,6 +171,8 @@ $u_*$ is
 \]
 Both its multiplier and its spinor norm are trivial. In particular,
 ordinary similarity factors cannot distinguish it from the identity.
+In this example passage to the adjoint group kills the entire
+nontrivial quotient by $R$-equivalence.
 
 There is a related distinction for the simply connected cover.
 Chernousov and Merkurjev \cite[Theorem~6.7 and Example~6.9]{CMS}
@@ -153,20 +191,39 @@ that a single rational similitude lifting to $L$ has the \emph{same}
 signs at the two places. Example~\ref{ex:jump} exhibits a proper
 isometry for which the signs differ when lifting is omitted.
 
-To prove this assertion we modify a polynomial lattice at one prime at
-a time. Isometries require isotropic lines. A prime occurring to odd
-order in a multiplier requires a maximal isotropic space, and the two
-components of the maximal isotropic Grassmannian give different
-lifting obstructions. We vary the chosen space together with its
-prime until an explicit matrix gives both reductions. A degree bound
-allows us to specialize the leading matrices in this deformation.
+A change of lattice at a single prime separates two difficulties.
+An isotropic line removes a pole of an isometry. Such changes occur
+in pairs at each prime when the spinor norm is trivial. An odd order
+of the multiplier calls instead for a maximal isotropic subspace.
+Here varying the subspace alone would keep its multiplier fixed.
+We move a graph together with the prime defined by its multiplier,
+ending at a graph for which one can write down the matrix. A degree
+bound makes its reduction at infinity accessible throughout the
+deformation. The two possible lifting obstructions remain distinct
+even at the endpoint.
 
-The comparison rules out an elementary word by approximation
-(\sref{lower}). For the upper bound we use the same deformations as
-rational paths and reduce to two constant block classes
-(\sref{upper}). We finish in \sref{other} with the vanishing results for
-$E_{8,2}^{66}$, $F_{4,1}^{21}$ and the two rank-one indices of $E_6$.
+This proves the two-place identity (Theorem~\ref{thm:two}).
+An elementary expression at one place would violate it by weak
+approximation. For the converse, the very same deformations give
+rational paths reducing every class to a single six-dimensional
+spin group. Over $k$ the six signs suffice to count its classes.
+Over $k'$ we use Rost's injection into fourth cohomology. Away
+from the coordinate divisors the algebra has good reduction, and
+only one symbol can survive the resulting residue conditions.
+The order of the reduced Whitehead group alone also follows from
+the graded calculation of Hazrat and Wadsworth \cite{HW}.
+The comparison with the six-dimensional group and the residue
+calculation here are independent of any general formula for
+half-spin quotients.
 
+To compare more than two places we interchange reduction on the
+curve with reduction in the coefficient field. The obstacle to
+interchanging them is a pole on a divisor through their intersection.
+The same line modifications remove these poles, and the two-place
+identity controls what the modifications contribute. Two such
+interchanges leave a single binary isometry whose determinant gives
+all the local classes. Section~\ref{sec:other} records the
+comparison with other exceptional indices.
 
 \section{Residue signs in dimension six}\label{sec:signs}
 
@@ -252,7 +309,8 @@ the given constant class. It follows that $C(z)C(0)^{-1}$ lifts to
 $\Spin(\ph)(k(z))$. The lift extends at both endpoints by finiteness
 of the covering and normality of the local rings.
 
-Put $B=(a,b)_k\otimes_k(c,d)_k$, in quaternion notation. The
+Write $B_F=(a,b)_F\otimes_F(c,d)_F$ for $F/k'$ in quaternion
+notation, and put $B=B_k$. The
 exceptional isomorphism $D_3=A_3$ gives
 \begin{equation}\label{eq:albert}
       \Spin(\ph)\simeq\SL_1(B),\qquad
@@ -262,7 +320,9 @@ Indeed $\ph$ represents the difference of the two quaternion norms
 in the Witt ring, since $-1$ is a square. The even Clifford components
 have degree four and class $[B]$ in the Brauer group. The half-spin
 realization gives the first isomorphism and passage to adjoint groups
-the second \cite[\S15]{KMRT}. Also $B$ is division. Assign to the
+the second \cite[\S\S15--16, 26]{KMRT}. These identifications hold
+already over $k'$ with $B_{k'}$. Also $B$ is division, so $B_{k'}$
+is division as well. Assign to the
 four quaternion generators half the values of their squares. The
 sixteen standard monomials then have distinct values modulo $\Z^4$.
 In any product the two leading monomials give the unique term of
@@ -282,7 +342,7 @@ signs. Applying $\ep$ proves the lemma.
 \end{proof}
 
 We also need rational curves in each component of $\GO(\ph)$ over
-extensions of $k$. By \eref{albert} the projective proper group is
+extensions of $k'$. By \eref{albert} the projective proper group is
 open in $\mathbb P(B)$. The scalar $\Gm$-torsor over it is generically
 trivial, so $\GO^+(\ph)$ is rational. A reflection translates it to
 the other component. In a rational connected group over an infinite
@@ -363,7 +423,9 @@ $M\in\GO^+(\ph)(F)$ the matrix $\diag(M,M)$ also lifts. With
 $r^2=\lambda(M)$ the point $[j(M/r),r]$ is independent of the choice
 of root precisely because $j(-I_6)=\eta$.
 
-For $F=k$ or $k(z)$ and a monic irreducible $p\ne t$ in $F[t]$,
+In the polynomial and local calculations below let $\kappa=k'$ or
+$k$, and let $F=\kappa$ or $\kappa(z)$. We use residue signs only
+for $\kappa=k$. For a monic irreducible $p\ne t$ in $F[t]$,
 the cover extends over $F[t]_{(p)}$. Both forms are unimodular there.
 The same diagonal construction of $j$ and the quotient by
 $(\eta,-1)$ work over this ring, where $2$ is invertible. In
@@ -374,8 +436,8 @@ auxiliary parameter, using the unit-class argument of \lref{constant}.
 
 \section{Reduction at zero and infinity}\label{sec:local}
 
-For the local calculations let $F=k$ or $k(z)$. The form $\ph$ stays
-anisotropic over $k(z)$ by specialization. At zero take $s=t$. At
+The form $\ph$ stays anisotropic over $\kappa(z)$ by
+specialization. At zero take $s=t$. At
 infinity take $s=t^{-1}$, interchange the blocks and scale $q$ by
 $-1/t$. In either case the local form over $F((s))$ is
 $q_s=\ph\perp-s\ph$. If $\ord_s x$ is the least coordinate valuation,
@@ -410,8 +472,8 @@ are proper and
 \end{lemma}
 \begin{proof}
 For constant block isometries \eref{spin} follows by factoring the
-blocks into reflections. The kernel of diagonal reduction on
-isometries consists of squares of isometries. Indeed, if $g$ belongs to that
+blocks into reflections. Every isometry in the kernel
+of diagonal reduction is a square of an isometry. Indeed, if $g$ belongs to that
 kernel, $g-I$ is strictly block lower triangular modulo $s$, so its square
 is divisible by $s$. The binomial series for $g^{1/2}$ converges
 in the matrix ring. Taking adjoints with respect to $q_s$ sends this
@@ -437,19 +499,40 @@ matrix $U$ of size six put
       J=\begin{pmatrix}0&tI_6\\ I_6&0\end{pmatrix},\qquad
       J_U=J\diag(U,U).
 \]
-There is a choice $U\in\{I_6,R\}$ for which $P=J_U$ lifts. To see
-this, $J$ is proper of multiplier $-t$, with $J^2=tI_{12}$. All
-finite valuations of $\theta(J)$ away from $t$ are even, so
-$\theta(J)=[b t^i]$ for $b\in k^\times$ and $i=0$ or $1$.
-At $t=1$ divide the swap by $\iota=\sqrt{-1}\in\C$. The resulting
-isometry preserves the complementary totally isotropic diagonal and
-anti-diagonal spaces and acts by $\iota^{-1}$ on the first. Its
-determinant there is a square. On a hyperbolic space the spinor norm
-of $(X,X^{-{\rm T}})$ is $[\det X]$, as one checks on diagonal
-matrices by two reflections in each plane and on elementary matrices
-by writing them as squares. Thus $[b]=1$. The two coordinate
-reflections in $\diag(R,R)$ have product of values of class $[-t]$,
-proving the assertion. Fix this $P$ throughout. We have $P^2=tI_{12}$.
+\begin{lemma}\label{lem:torus}
+For exactly one $U\in\{I_6,R\}$ the family $x I_{12}+yJ_U$ lifts
+over the entire open set $x^2-ty^2\ne0$. For the other choice its
+boundary is $[x^2-ty^2]$ over every extension of $K'$.
+\end{lemma}
+\begin{proof}
+For either choice the multiplier is $f=x^2-ty^2$ and the determinant
+is $f^6$. Pull back the double cover to the spectrum of
+$K'[x,y,1/f]$. This ring is factorial and $f$ is irreducible since
+$t$ is nonsquare. By the Kummer sequence the torsor is given by a
+unit $b f^i$ modulo squares, with $b\in (K')^\times$ and $i=0,1$.
+Evaluation at $(1,0)$ removes $b$. At $(0,1)$ the two matrices differ
+by $\diag(R,R)$, a product of reflections of spinor norm $[-t]$.
+Since this is nonsquare the two exponents differ.
+\end{proof}
+
+In the convention $\eta=j(-I_6)$ the lifting choice is $U=R$.
+Indeed put $r^2=-t$, $f_i=e_{i+6}$ and $b_i=e_i f_i/(d_i r)$.
+The $b_i$ commute and have square $-1$. The Clifford product
+\[
+              \gamma=\prod_{i=1}^6\frac{1-b_i}{\sqrt{2}}
+\]
+has norm one and sends $e_i,f_i$ by conjugation to $f_i/r,-r e_i$.
+Thus $[\gamma,r]$ lies over $J$. Its spin component satisfies
+$\gamma^2=\prod_i b_i=-\eta$, since grouping the first six
+vectors before the last six takes $15$ transpositions and the two
+normalized volume elements multiply to $j(-I_6)$. Conjugating
+$r$ to $-r$ therefore takes $[\gamma,r]$ to
+$[\gamma^{-1},-r]=[-\gamma,r]$. Hence $J$ does not lift over $K'$.
+
+Put $P=J_U$. Thus
+$\lambda(P)=-t$ and $P^2=tI_{12}$. The open set of
+Lemma~\ref{lem:torus} is rational, so a section of the cover on it
+also gives paths between lifts, up to the central kernel.
 
 \subsection{The two sign maps}
 Now take $F=k$. For $v=0,\infty$ and $g\in\GO^+(q)(K_v)$ define
@@ -478,8 +561,16 @@ has spinor norm $[d_i(d_i-td_j)]=[1-td_j/d_i]$, nontrivial by its
 simple zero. At zero the two reflections have identical reductions.
 At infinity they reflect coordinate $j$ of the second original block
 and coordinate $i$ of the first. Hence $\Delta$ has exactly two
-negative entries. This shows where the lifting hypothesis enters
-the comparison.
+negative entries.
+
+Even lifting separately at both places is insufficient. Write
+$g_{ij}=r_xr_y$ as above and take $g_{12}g_{13}g_{14}g_{56}$.
+Its spinor norm is the class of
+$\prod_{\lambda\in\{b/a,b,c/a,c\}}(1-\lambda t)$.
+The four simple zeros are distinct, but the constant term is one
+and the leading coefficient is $(bc/a)^2$. Thus it lifts at both
+places, with signs $\one$ at zero and $-\one$ at infinity, and
+does not lift globally.
 \end{example}
 
 
@@ -492,7 +583,7 @@ The following construction fixes that basis by evaluation at zero.
 Bounding the degrees of its columns at the same time will let us read
 off the reduction at infinity in a family.
 
-Let $F=k$ or $k(z)$, $\Lambda=F[t]^{12}$, and let $p\ne t$ be monic
+Let $F=\kappa$ or $\kappa(z)$, $\Lambda=F[t]^{12}$, and let $p\ne t$ be monic
 irreducible of degree $n$, with residue field $E=F[t]/(p)$. Denote
 by $(\, ,\,)$ the polarization of $q$ divided by two. We use two
 lattices $N$ in $F(t)^{12}$, with an associated monic polynomial $m$.
@@ -558,7 +649,7 @@ divisible by $t^2$, since the coordinates are regular at zero and
 $m(0)\ne0$. In either case anisotropy forces $w=0$. Thus both maps
 are isomorphisms.
 
-Write $\deg m=2r+\epsilon$, $\epsilon\in\{0,1\}$. On $V_0$ take
+Fix $\iota\in\C$ with $\iota^2=-1$. Write $\deg m=2r+\epsilon$, $\epsilon\in\{0,1\}$. On $V_0$ take
 $L_0(w)$ to be the coefficient of $t^r$ at infinity in $x$ if
 $\epsilon=0$, in $y$ otherwise. Comparing the constant and leading
 coefficients of $Q(w)$ gives
@@ -584,7 +675,7 @@ six into its complement in $V_1$. Their evaluations fix them uniquely.
 \end{proof}
 
 \subsection{Specialization in a parameter}\label{sec:family}
-We record precisely how the construction works over $k(z)$ for the
+We record precisely how the construction works over $\kappa(z)$ for the
 two families below. At $z=0,1$ the inputs are regular, the primes stay
 monic irreducible of degree $n$ with nonzero constant term, and the
 subspaces keep their dimensions. In the line case the prime is fixed.
@@ -607,7 +698,7 @@ in both cases yields linear systems with coefficients regular at the
 ends.
 
 The dimensions $6,12$ and the evaluation isomorphisms hold over
-$k(z)$ and separately over $k$ at each endpoint by the proof just
+$\kappa(z)$ and separately over $\kappa$ at each endpoint by the proof just
 given. Solving by a nonvanishing maximal minor at each end therefore
 gives regular columns with the prescribed specializations. The
 solutions agree generically by uniqueness. For graphs the choice
@@ -648,7 +739,7 @@ of reflections of unit norm.
 \end{proof}
 
 For an isotropic residue line $\ell$ write $h_\ell$ for the solution of \eref{basis}
-with $M=I_6$ and $N=N_\ell$. Over either $F=k$ or $k(z)$,
+with $M=I_6$ and $N=N_\ell$. Over either $F=\kappa$ or $\kappa(z)$,
 \begin{equation}\label{eq:lineclass}
                         \sn_q(h_\ell)=[p(t)/p(0)] .
 \end{equation}
@@ -658,25 +749,26 @@ finite valuation is even by integrality away from $t$ and by
 to a constant, fixed by its trivial unit class at zero.
 
 \begin{lemma}\label{lem:linepath}
-For fixed $p$ over $k$, the sign $\Delta(h_\ell)$ is independent
-of $\ell$. For two lines $\ell,\ell'$ there is a rational path
-from $h_\ell h_{\ell'}^{-1}$ to $1$ in $\SO(q)$ over $K$ with
-trivial generic spinor norm.
+For fixed $p$ over $\kappa$ and two lines $\ell,\ell'$ there is a
+rational path from $h_\ell h_{\ell'}^{-1}$ to $1$ in $\SO(q)$ over
+$\kappa(t)$ with trivial generic spinor norm. For $\kappa=k$ the
+sign $\Delta(h_\ell)$ is independent of $\ell$.
 \end{lemma}
 \begin{proof}
-The smooth projective residue quadric over $E=k[t]/(p)$ has a point,
+The smooth projective residue quadric over $E=\kappa[t]/(p)$ has a point,
 hence is rational. Choose an isotropic point whose tangent hyperplane
 avoids the two given points. Such a point exists by density, since
 each of the two avoidance conditions is a nonempty open condition.
 Projection from it gives an affine chart containing both points.
 A line in the chart gives a path $\ell(z)$ over $E$.
-Since $p$ remains irreducible over $k(z)$, the residue field there
+Since $p$ remains irreducible over $\kappa(z)$, the residue field there
 is $E(z)$. The construction
 in \sref{family} gives $h_{\ell(z)}$ regular at both ends with the
 specified values, and \eref{lineclass} proves the path assertion
 after right multiplication by $h_{\ell'}^{-1}$.
 
-The reductions at zero are both the identity. At infinity denote
+Now take $\kappa=k$. The reductions at zero are both the identity.
+At infinity denote
 the blocks by $A(z),D(z)$. From \eref{spin} and \eref{lineclass},
 taking the unit part at infinity and using monicity, we find
 \[
@@ -687,9 +779,10 @@ are regular and invertible at the endpoints. Apply \lref{constant}.
 \end{proof}
 
 \begin{prop}\label{prop:iso}
-Every $g\in\SO(q)(K)$ is a product of the $h_\ell$ followed by a
-constant block isometry. If $\sn_q(g)=1$, the number of factors
-at each prime is even and $\Delta(g)=\one$.
+Every $g\in\SO(q)(\kappa(t))$ is a product of the $h_\ell$ followed
+by a constant block isometry. If $\sn_q(g)=1$, the number of factors
+at each prime is even and the block isometry has trivial spinor norm.
+In this case $\Delta(g)=\one$ when $\kappa=k$.
 \end{prop}
 \begin{proof}
 At $t=0$ the lattice $g\Lambda$ is already standard by \eref{blocks}.
@@ -701,7 +794,7 @@ we have $(x,w)$ integral, whence $w\in(N_\ell)_p$. In addition
 $v/p=p^{s-1}x$ belongs to $(N_\ell)_p\cap N'$ and lies outside
 $\Lambda_p$. Thus replacing $g$ by $h_\ell^{-1}g$ strictly decreases
 \[
-             \operatorname{length}_{k[t]_{(p)}}
+             \operatorname{length}_{\kappa[t]_{(p)}}
                     \bigl(N'/(\Lambda_p\cap N')\bigr)
 \]
 at $p$. At every other prime the left multiplier stabilizes
@@ -713,8 +806,9 @@ constant in the first block and zero in the second. Orthogonality
 and the same degree bound force the last six into the constant second
 block. Such a block isometry has unit spinor norm at every $p\ne t$
 in the sense of valuation. Thus trivial spinor norm of $g$ forces
-each prime to occur evenly by \eref{lineclass}. The signs at that
-prime cancel by \lref{linepath}, and the block factor has
+each prime to occur evenly by \eref{lineclass}. The line factors
+then have total spinor norm one. For $\kappa=k$ their signs at
+each prime cancel by \lref{linepath}, and the block factor has
 $\Delta=\one$.
 \end{proof}
 
@@ -726,53 +820,53 @@ colength six. The choice between two maximal subspaces is the
 point where the double cover in \eref{levi} is essential.
 
 \begin{prop}\label{prop:graph}
-Let $p\ne t$ be monic irreducible over $k$, put $E=k[t]/(p)$ and
-$\alpha=t\bmod p$. Suppose $\ph_E\perp-\alpha\ph_E$ is hyperbolic.
-There is a liftable $g_p\in\GO^+(q)(K)$ of multiplier $p$ with
-$\Delta(g_p)=\one$. It can be joined by a rational path of generically
-liftable matrices to a matrix $A I_{12}+B J_{\Sigma}$ of nonsquare multiplier,
-up to a common proper diagonal isometry. Here $\Sigma=I_6$ or $R$.
+Let $p\ne t$ be monic irreducible over $\kappa$, put
+$E=\kappa[t]/(p)$ and $\alpha=t\bmod p$. Suppose
+$\ph_E\perp-\alpha\ph_E$ is hyperbolic. Let $T$ be a similitude
+of $\ph_E$ with multiplier $\alpha$. The matrix $g_T$ of
+\pref{interpolate} for the graph $W_T=\{(Ty,y):y\in E^6\}$ lifts
+if and only if $T$ has the orientation of $U$.
+
+In this orientation $g_T$ is joined by a generically liftable
+rational path to a matrix $A I_{12}+B P$ up to a common proper
+diagonal isometry. For $\kappa=k$ it satisfies $\Delta(g_T)=\one$.
 \end{prop}
 
 \begin{proof}
-\lead{Choice of graph}
-Witt cancellation gives a similitude $T$ of $\ph_E$ of multiplier
-$\alpha$. The graphs $W_T=\{(Ty,y):y\in E^6\}$ and $W_{TR}$ are
-maximal isotropic. For either one, \pref{interpolate} gives a matrix
-$g$ of multiplier $p$ with equal proper reductions at zero. Its
-boundary satisfies
+\lead{Two possible boundaries}
+Witt cancellation gives such a $T$, and composing with $R$ gives
+the other orientation. Changing the normalization $M$ in
+\eref{basis} right multiplies $g_T$ by $\diag(D,D)$ for some
+$D\in\SO(\ph)(\kappa)$, by uniqueness. This preserves the boundary
+and, over $k$, the signs. For either orientation we have
 \begin{equation}\label{eq:options}
-                \theta(g)\ \in\ \{1,[p(t)/p(0)]\}.
+                \theta(g_T)\ \in\ \{1,[p(t)/p(0)]\}.
 \end{equation}
 Indeed it is integral invertible away from $p,t$ at finite places.
 At zero remove the common diagonal of the reductions and the scalar
 square root of the remaining principal-unit multiplier. The isometry
 left over is in the kernel of reduction and hence a square by the
-proof of \lref{local}. Therefore $\theta(g)$ is locally trivial at
+proof of \lref{local}. Therefore $\theta(g_T)$ is locally trivial at
 zero, giving \eref{options} by factorization.
 
-The two graphs intersect in dimension five, since $R$ fixes a
-hyperplane. Their preimages meet in colength one on both sides.
-Applying $g_T^{-1}$ to the two lattices shows that $g_T^{-1}g_{TR}$
-is an isometry taking the standard lattice to a neighbor at $p$.
-By \lref{neighbor} its spinor norm has odd valuation there. Thus
-exactly one graph gives a liftable matrix. Denote its defining
-similitude by $T_0$. Changing the normalization $M$ in \eref{basis}
-multiplies the matrix on the right by $\diag(D,D)$ for
-$D\in\SO(\ph)(k)$, by uniqueness. This changes neither the boundary
-nor the signs.
+One can already see why the graphs of $T$ and $TR$ give different
+answers. They meet in dimension five, so their preimages meet in
+colength one on both sides. Applying $g_T^{-1}$ shows that
+$g_T^{-1}g_{TR}$ takes the standard lattice to a neighbor at $p$.
+Its spinor valuation is odd by \lref{neighbor}. To identify the
+lifting orientation and control the signs we move the prime.
 
 \lead{Moving the prime}
-Choose $c_0\in E^\times$ such that $c_0^2$ generates $E/k$.
-Indeed, distinct embeddings of the separable field $E$ have distinct
-squares on a nonempty open subset of the affine space underlying $E$,
-and $k$ is infinite. Choose $\Sigma=I_6$ or $R$ so that $c_0 \Sigma$ has the
-same orientation as $T_0$. The rationality proved in \sref{signs}
-gives a path $T_z$ of similitudes over $E$ from $T_0$ to $c_0 \Sigma$.
-Set
+Choose $c_0\in E^\times$ such that $c_0^2$ generates $E/\kappa$.
+Indeed the squared values under distinct embeddings of the separable
+field $E$ are pairwise distinct on a nonempty open subset of the
+affine space underlying $E$, and $\kappa$ is infinite. Take
+$\Sigma=I_6$ or $R$ of the orientation of $T$. By the rationality
+proved in \sref{signs} there is a rational path $T_z$ over $E$
+from $T$ to $c_0\Sigma$. Set
 \begin{equation}\label{eq:prime}
        \alpha_z=\lambda(T_z),\qquad
-       p_z(t)=N_{E(z)/k(z)}(t-\alpha_z),\qquad n=[E:k].
+       p_z(t)=N_{E(z)/\kappa(z)}(t-\alpha_z),\qquad n=[E:\kappa].
 \end{equation}
 The determinant of $1,\alpha_z,\ldots,\alpha_z^{n-1}$ in a fixed
 basis of $E$ is nonzero at both ends, hence also generically.
@@ -781,32 +875,24 @@ and at both ends. Its constant term stays nonzero there. The same
 determinant expresses every entry of $T_z$ in the power basis with
 coefficients regular at the two ends.
 
-Use the graph of $T_z$ via $k(z)[t]/(p_z)\simeq E(z)$ to obtain
-$g_z$ by \sref{family}. We may take $g_p=g_{z=0}$. The generic
-boundary is one of \eref{options} with $p_z$ in place of $p$.
-Both representatives are units at $z=0$ over $k(t)$, and the second
-specializes to the nonsquare $p(t)/p(0)$. Since $g_p$ lifts, the
-generic boundary is trivial. In particular $g_{z=1}$ lifts as well.
-
-The signs at $t=0$ are $\one$ at both parameter values. At $t=\infty$
-normalize the family on the left by
-\[
-                      t^{-\lfloor n/2\rfloor}P^{-(n\bmod 2)} .
-\]
-This factor lifts and contributes no sign. The multiplier is now a
-unit at infinity. The two reductions specialize by \sref{family} and
-are invertible at both ends. By \eref{rel} their ratio has trivial
-spinor norm over $k(z)$. Lemma~\ref{lem:constant} shows that its
-signs agree at $z=0,1$.
+Apply \sref{family} to this graph via
+$\kappa(z)[t]/(p_z)\simeq E(z)$ to obtain $g_z$. Its boundary is
+one of \eref{options} with $p_z$ in place of $p$. Over $\kappa(t)$
+both representatives are units at $z=0,1$ and the second specializes
+to a nonsquare at each end, by irreducibility. The matrices and
+their inverses are regular there. Specializing the double cover
+therefore shows that liftability at either endpoint is equivalent
+to generic liftability.
 
 \lead{The square endpoint}
-Put $p_1=N_{E/k}(t-c_0^2)$. Introduce $w^2=t$ and define $A,B\in k[t]$
+Put $p_1=N_{E/\kappa}(t-c_0^2)$. Introduce $w^2=t$ and define
+$A,B\in\kappa[t]$
 by separating the even and odd powers in
 \[
       A(t)+wB(t)=\xi\prod_{\sigma}(w+\sigma(c_0)),
            \qquad \xi^2=(-1)^n ,
 \]
-where $\sigma$ ranges over the $k$-embeddings of $E$. Multiplication
+where $\sigma$ ranges over the $\kappa$-embeddings of $E$. Multiplication
 by the expression at $-w$ gives $A^2-tB^2=p_1$. Thus
 \begin{equation}\label{eq:square}
           g^\circ=A I_{12}+B J_{\Sigma}
@@ -817,18 +903,60 @@ $w=-c_0,c_0$ gives $A(c_0^2)=c_0 B(c_0^2)$ with $B(c_0^2)\ne0$,
 since the squared conjugates are distinct. The image modulo $p_1$
 is the graph of $c_0 \Sigma$. By containment and determinants the image
 lattice is its preimage. At zero the common reduction is $A(0)I_6$,
-proper of multiplier $p_1(0)$. Uniqueness in \eref{basis} therefore
+proper of multiplier $p_1(0)=A(0)^2$. Uniqueness in \eref{basis} therefore
 relates $g^\circ$ to $g_{z=1}$ by a common proper diagonal isometry.
 
-If $n=2r$, then $A$ has leading term $\xi t^r$ and $\deg B<r$.
-After multiplication by $t^{-r}$ the two diagonal reductions at
-infinity are equal. If $n=2r+1$, then $B$ has leading term
-$\xi t^r$ and $\deg A\le r$. The diagonal blocks of $P^{-1}g^\circ$
-are both $B U^{-1} \Sigma$, so after multiplication by $t^{-r}$ their
-reductions again agree. Hence $\Delta(g^\circ)=\one$, proving the
-proposition since $p_1$ is irreducible of positive degree.
+By \lref{torus} the boundary of $g^\circ$ is trivial for
+$\Sigma=U$ and is $[p_1]$ otherwise. This proves the orientation
+criterion. For $\Sigma=U$, right multiplication of the path by a
+fixed common diagonal if necessary gives the prescribed initial
+matrix and the asserted endpoint.
+
+\lead{The signs}
+Take $\kappa=k$ and $\Sigma=U$. At $t=0$ both endpoints have sign
+$\one$. At infinity normalize the family on the left by
+\[
+                      t^{-\lfloor n/2\rfloor}P^{-(n\bmod 2)} .
+\]
+This factor lifts and contributes no sign. The multiplier is now a
+unit at infinity. The two reductions specialize by \sref{family}
+and are invertible at both ends. By \eref{rel} their ratio has
+trivial spinor norm over $k(z)$. Lemma~\ref{lem:constant} shows
+that its signs agree at $z=0,1$.
+
+For $n=2r$ the leading term of $A$ is $\xi t^r$ and $\deg B<r$.
+The two diagonal reductions of $t^{-r}g^\circ$ at infinity coincide.
+For $n=2r+1$ the leading term of $B$ is $\xi t^r$ and $\deg A\le r$.
+The two diagonal blocks of $P^{-1}g^\circ$ are both $B I_6$, so
+again their reductions after scaling by $t^{-r}$ coincide. Thus
+$\Delta(g^\circ)=\one$, as required.
 \end{proof}
 
+\begin{cor}\label{cor:factors}
+Over $\kappa(t)$ every liftable proper similitude is a product of
+matrices from the lifting component of \pref{graph}, powers of $P$,
+scalars, common diagonals of proper similitudes of $\ph$ over
+$\kappa$, and a proper isometry of trivial spinor norm.
+\end{cor}
+\begin{proof}
+Write $m=\lambda(g)$ for the multiplier of the given similitude. If a finite prime $p\ne t$
+occurs to odd order in $m$, the residue form of $q$ there is
+hyperbolic. Indeed $q\simeq m q$ over the completion. In the
+two-residue decomposition of the Witt group \cite[Chap.~VI]{Lam},
+the second residue of $q$ is zero by unimodularity. That of $m q$
+is the class of the residue form scaled by the residue of the unit
+part of $m$. Scaling is invertible, so the residue form has zero
+Witt class.
+
+For each such $p$ divide out one liftable graph matrix of
+multiplier $p$, then remove the valuation at $t$ by a power of $P$.
+What remains has multiplier of even valuation at every finite prime.
+Removing a scalar by factorization in $\kappa[t]$ leaves a constant
+multiplier $b\in\kappa^\times$. Reduction at zero gives a
+similitude of $\ph$ of multiplier $b$. Make it proper by a reflection
+if necessary and divide out its common diagonal. The resulting
+proper isometry still lifts, so its spinor norm is trivial.
+\end{proof}
 
 \section{The two-place identity and nonvanishing}\label{sec:lower}
 
@@ -839,29 +967,16 @@ For every $\ell\in L(K)$ one has
 \]
 \end{mainthm}
 \begin{proof}
-Put $g=\rho(\ell)$ and $m=\lambda(g)$. If a finite prime $p\ne t$
-occurs to odd order in $m$, the residue form of $q$ there is
-hyperbolic. Indeed $q\simeq m q$ over the completion. In the
-two-residue decomposition of the Witt group \cite[Chap.~VI]{Lam},
-the second residue of $q$ is zero by unimodularity. That of $m q$
-the class of the residue form scaled by the residue of the unit
-part of $m$. Scaling is invertible, so the residue form has zero
-Witt class.
-
-For each such $p$ divide out a $g_p$ from \pref{graph}, then a
-power of $P$ to remove the valuation at $t$. These factors all lift
-and have $\Delta=\one$. The remaining multiplier has even valuation
-at every finite prime. After removing a scalar by factorization in
-$k[t]$, the multiplier is a constant $b\in k^\times$. Reduction at
-zero shows that $b$ is a similarity factor of $\ph$, hence a square.
-Remove a final scalar. The remaining proper isometry lifts and thus
-has trivial spinor norm. Proposition~\ref{prop:iso} gives
-$\Delta=\one$, as required.
+Apply Corollary~\ref{cor:factors} with $\kappa=k$. The graph factors
+have $\Delta=\one$ by \pref{graph} and the isometry by \pref{iso}.
+The other factors have trivial signs at each place.
 \end{proof}
 
 \begin{cor}\label{cor:nonzero}
-The class of $u_*$ is nontrivial over $K_0$, and hence over $K$ and
-$K'$.
+For $v=0,\infty$ a point $\ell_v\in L(K_v)$ with
+$\delta_v(\rho(\ell_v))=-\one$ does not belong to $G(K_v)^+$.
+In particular $u_*$ is nontrivial in the Whitehead groups over
+$K_0,K_\infty,K$ and $K'$.
 \end{cor}
 \begin{proof}
 Since $\prod_{i=1}^6d_i=(abcd)^2$, the Clifford element in
@@ -871,98 +986,84 @@ first six coordinate reflections, namely $h_*$. We have
                  \delta_0(h_*)=-\one,\qquad
                  \delta_\infty(I_{12})=\one.
 \]
-Local constancy and Theorem~\ref{thm:two} give neighborhoods of
-$u_*$ in $L(K_0)$ and $1$ in $L(K_\infty)$ which no single element
-of $L(K)$ meets simultaneously.
+Also $\delta_\infty(h_*)=-\one$ since the blocks are exchanged.
+For either $v$ let $w$ be the other place. By local constancy and
+Theorem~\ref{thm:two}, no point in $L(K)$ can simultaneously
+approximate $\ell_v$ at $v$ and $1$ at $w$ arbitrarily closely.
 
-Suppose $u_*\in G(K_0)^+$. Let $U^-,U^+$ be the radicals of the
-opposite minimal parabolics over $K$ with common Levi $L$. They are
-still radicals of minimal parabolics over $K_0$. In relative rank
-one their points generate $G(K_0)^+$. Indeed, by rational conjugacy
-and relative Bruhat decomposition \cite[Proposition~5.14 and
-Theorem~5.15]{BT}, the rational minimal parabolics comprise one fixed
-parabolic and the conjugates of its opposite by the radical of the
-fixed one. Every proper parabolic is minimal here.
+Let $U^-,U^+$ be the radicals of the opposite minimal parabolics
+over $K$ with Levi $L$. Over any completion of $K$ their points
+generate the elementary subgroup \cite[Fact~4.3(2)]{Gi}. At $0$ and
+$\infty$ this also follows directly from rank one. By rational
+conjugacy and relative Bruhat decomposition \cite[Proposition~5.14
+and Theorem~5.15]{BT}, the proper parabolics comprise one fixed
+minimal parabolic and the conjugates of its opposite by the radical
+of the fixed one.
 
-Fix a word for $u_*$ in the two radicals. Each is an affine space
-over $K$ with identity as origin, by the exponential map in
-characteristic zero. Approximate the finitely many word coordinates
-at zero by elements of $K$ which simultaneously approximate zero
-at infinity. This uses weak approximation for the field $k(t)$.
-The resulting word in $G(K)$ approaches $u_*$ at zero and $1$ at
-infinity as closely as desired. Both targets belong to the open
-cell $U^- L U^+$. A sufficiently close word therefore lies in this
-cell, and its regular projection to $L$ contradicts the preceding
-separation of neighborhoods. This proves the assertion over $K_0$.
+If $\ell_v$ were elementary, fix a word for it in these two radicals.
+Each is an affine space over $K$ with identity as origin, by the
+exponential map in characteristic zero. By weak approximation in
+$k(t)$ approximate the finitely many word coordinates at $v$ while
+approximating zero at $w$. The resulting word in $G(K)$ is as close
+as desired to the two targets. Both are in the open cell
+$U^- L U^+$. A sufficiently close word thus belongs to the cell,
+and its regular projection to $L$ contradicts the separation above.
 An elementary product over either subfield stays elementary upon
-extension, proving the other two assertions.
+extension, proving the assertions over $K$ and $K'$.
 \end{proof}
 
 
 \section{Calculation of the quotient}\label{sec:upper}
 
-We now show that the sign detected in \sref{lower} accounts for
-the entire quotient over $K$ and $K_0$. The paths used to compare signs also
-allow us to remove factors from the Whitehead group.
+The paths used to compare signs will reduce the whole quotient to
+one block. We do this before counting the classes, since over $k'$
+the square classes of values of $\ph$ are no longer a six-element set.
 
 \subsection{Lifts of paths}
-For the isotropic group $G$ we use the comparison
+In this section take $\kappa=k'$ or $k$ and
+\[
+           F=\kappa(t),\quad \kappa((t))\quad\text{or}\quad
+                      \kappa((t^{-1})).
+\]
+For the isotropic simply connected group $G$ we use the comparison
 \begin{equation}\label{eq:comparison}
                         W(G,F)\simeq G(F)/R
 \end{equation}
-of \cite[Theorem~7.2]{Gi}. In particular it suffices to show that
-a point lies in $RG(F)$ to discard it. For $F=K$ or $K_0$ the
-image of $L(F)$ generates $W(G,F)$. Indeed, the open cell and any
-translate meet in an $F$-point by Zariski density of rational points
-of a connected reductive group over an infinite field. Every element
-is therefore a product of a cell element and the inverse of another,
-and the radicals are elementary.
+of \cite[Theorem~7.2]{Gi}. In fact this comparison and the following
+open-cell argument apply over every extension $F/K'$. The map $L(F)/R\to G(F)/R$ is an
+isomorphism. Indeed the open cell and each translate meet in an
+$F$-point by Zariski density, so the cell generates and the radicals
+are elementary. A rational path in $G$ between Levi points projects
+to one in $L$ on the open subset of the parameter line containing
+the two endpoints.
 
-A rational path of proper similitudes over $F$, regular and invertible
-at its endpoints and with trivial generic $\theta$, lifts generically
-to $L$ and then at both endpoints by finiteness. The ambiguity in
-the lift is the spin scalar $-1$. It lies in the spin group of any
-nondegenerate two-plane in $q$, a one-dimensional rational torus
-by the conic parametrization. Thus either lift has the same class.
-This argument applies over $K'$ as well. In the Clifford algebra,
+A rational path in $\GO^+(q)$ with trivial generic boundary lifts
+generically to $L$. The lift extends at each endpoint where the path
+is defined, by finiteness and normality. The ambiguity in the lift
+is the spin scalar $-1$. It lies in the spin group of any
+nondegenerate two-plane in $q$, a rational one-dimensional torus by
+the conic parametrization. Thus either lift has the same class,
+even modulo spin paths for paths of isometries. In particular
 \[
                    u_*^2=(-1)^{\binom62}
-                           \frac{\prod_{i=1}^6 d_i}{(abcd)^2}=-1 .
+                           \frac{\prod_{i=1}^6 d_i}{(abcd)^2}=-1
 \]
-Together with Corollary~\ref{cor:nonzero} this proves the assertion
-about the order of the class over all three fields.
+gives order two in view of Corollary~\ref{cor:nonzero} and scalar
+extension to $K_0$ or $K_\infty$.
 
-Lifts of scalars and of $\diag(A,A)$ for $A\in\SO(\ph)(F)$ are
-trivial in the quotient. Use the scalar torus in \eref{levi} and
-the map $j$, respectively. Here $\SO(\ph)$ is rational by the
-Cayley transform.
-
-\begin{lemma}\label{lem:path}
-Let $F=K$ or $K_0$ and $\Sigma$ be a diagonal sign matrix of size six.
-If $a'I_{12}+b'J_{\Sigma}$ lifts and its multiplier $a'^2-tb'^2$ is
-nonsquare, both lifts are trivial in $W(G,F)$.
-\end{lemma}
-\begin{proof}
-Take the matrix path and its multiplier
-\[
-    g(z)=(1-z+za')I_{12}+zb'J_{\Sigma},\qquad
-    f(z)=(1-z+za')^2-tz^2b'^2 .
-\]
-The determinant is $f(z)^6$. Since $t$ is nonsquare in $F$ and
-$b'\ne0$, $f$ is an irreducible quadratic. At any finite prime in
-$F[z]$ other than $(f)$ the path is an integral invertible proper
-similitude and the cover is defined over the local ring by base
-change from $F$. Thus $\theta(g(z))$ is constant up to a power
-of $[f]$. At $z=0$ the boundary is trivial and $f(0)=1$, so its
-only possibilities are $1$ and $[f]$. The latter is excluded by
-liftability at $1$ and the nonsquare value $f(1)$. The path therefore
-lifts as asserted.
-\end{proof}
-
-This applies to $P$ over both fields. It applies over $K$ also to
-$g^\circ$ in \eref{square}. The generically liftable path in
-\pref{graph} and the common diagonal change at its endpoint show that
-every $g_p$ chosen there has trivial lifts in $W(G,K)$.
+The following factors have trivial lifts modulo $R$.
+\begin{itemize}
+\item Scalars lift through the scalar torus. For a common diagonal
+of a proper similitude $M$ use the lift $[j(M/r),r]$,
+$r^2=\lambda(M)$, of \sref{cover}. It defines a morphism on
+$\GO^+(\ph)$ by descent along the square-root cover. This group
+is rational by \sref{signs}.
+\item The family $xI_{12}+yP$ has a section by \lref{torus}.
+A line in the parameter plane from $(1,0)$ to any point of the
+open set gives a rational path. This removes $P$ and also the
+endpoint of \pref{graph}, up to the common diagonal already treated.
+Consequently the liftable graph factors themselves disappear.
+\end{itemize}
 
 \subsection{Reflection products}
 For an anisotropic quadratic space $V$ over $F$ of dimension at
@@ -988,57 +1089,510 @@ one factor, at the cost of a factor with an $R$-trivial spin lift.
 This reasoning concerns the whole product and does not require the
 individual factors to lift.
 
-\begin{lemma}\label{lem:blocks}
-A liftable constant block isometry $\diag(A,D)$, with
-$A,D\in\OO(\ph)(k)$, contributes either $1$ or the class of $u_*$
-over $K$ and over $K_0$.
-\end{lemma}
+\begin{prop}\label{prop:blocks}
+The maps induced by the first block and by inclusion,
+\[
+    \Spin(\ph)(\kappa)/R \longrightarrow H(F)/R
+                   \longrightarrow G(F)/R ,
+\]
+are surjective.
+\end{prop}
 \begin{proof}
-By \lref{local} both blocks are proper and $C=A^{-1}D$ has trivial
-spinor norm over $k$. Remove the common diagonal of $A$. Factor $C$ into
-reflections over $k$. The parity vector of the numbers of reflections
-in the six value classes is the sign vector in additive notation.
-By \eref{parity} these counts are either all even or all odd.
-Using \eref{comm}, pair off repeated classes. Each pair lies in
-$T(\ph)$ by the plane argument. In the odd case replace the one
-remaining reflection of each class by the corresponding coordinate
-reflection, again using the plane argument and \eref{comm}. The
-product becomes $-I_6$. Scaling $\ph$ by $-t$ preserves each comparison
-of two square classes. Thus on the second block this leaves
-$\diag(I_6,-I_6)$, which differs from $h_*$ by a common proper
-diagonal.
+For $F=\kappa(t)$ use Corollary~\ref{cor:factors} and the preceding
+paths to reduce a Levi class to a liftable isometry. For a completion,
+first remove a power of $P$ so that the multiplier is a unit. Its
+residue is a multiplier of $\ph$ by \eref{blocks}. Remove a common
+proper diagonal with that residue multiplier, then the scalar square
+root of the remaining principal unit. This proves surjectivity of
+the second map in all cases.
+
+Now start with a point of $H(F)$. Its vector image has trivial spinor
+norm. Over $\kappa(t)$ use \pref{iso} and reorder the line factors
+modulo $T(q)$, collecting them in pairs at each prime. We may replace
+one factor in each pair by its inverse by \eref{comm} and the
+exponent-two property. Each pair $h_\ell h_{\ell'}^{-1}$ then lies
+in $T(q)$ by \lref{linepath}. Only a constant block isometry remains.
+Over a completion the block isometry formed by the two reductions
+has trivial spinor norm by \eref{spin}. Removing it leaves a square
+of an isometry by \lref{local}, which belongs to $T(q)$ by
+\eref{comm}. At infinity return the blocks to their original order.
+
+Write the remaining matrix as $\diag(A,D)$. Both blocks are proper
+and $AD^{-1}$ has trivial spinor norm over $\kappa$ by \lref{local}.
+The common diagonal of $D$ lifts by $j$ and is trivial even modulo
+spin paths, since $\SO(\ph)$ is rational by the Cayley transform.
+Right division leaves $\diag(AD^{-1},I_6)$, which lifts in the first
+block. The scalar ambiguity was dealt with above.
 \end{proof}
 
-\subsection{The complete field}
-Let $g$ be the image of a point of $L(K_0)$. Remove a power of
-$P$ so that its multiplier is a unit. The residue multiplier is a
-square by \sref{signs}, hence the unit is a square by Hensel's
-lemma. Divide out the scalar. For the resulting liftable isometry,
-\eref{spin} shows that the constant block isometry formed by its
-reductions has trivial spinor norm. After removing it we are in
-the kernel of diagonal reduction, hence have a square of an isometry
-by \lref{local}. This square lies in the commutator subgroup, so
-\eref{comm} removes it. Lemma~\ref{lem:blocks} gives the desired
-upper bound.
+\subsection{Counting the constant classes}
+Over $k$, factor the vector image of a point of $\Spin(\ph)(k)$ into
+reflections. The parities of their counts in the six value classes
+are the signs in additive notation. By \eref{parity} the counts are
+all even or all odd. Modulo $T(\ph)$ we may reorder and pair off
+repeated classes. In the odd case replace the remaining reflection
+of each class by the corresponding coordinate reflection, using the
+plane argument. Their product is $-I_6$. This proves the upper bound
+of two over $k$, with the two possibilities represented by $1,u_*$.
 
-\subsection{The rational function field}
-For $g\in\rho(L(K))$ repeat the multiplier reduction of
-Theorem~\ref{thm:two}. The preceding path arguments remove the
-$g_p$, $P$ and scalar factors in the Whitehead group. Factor the
-remaining spinor-norm-one isometry by \pref{iso}. Every prime
-occurs evenly and \eref{lineclass} shows that the final constant
-block factor itself has trivial spinor norm.
+\begin{lemma}\label{lem:residue}
+For $B_{k'}=(a,b)_{k'}\otimes(c,d)_{k'}$ the image of Rost's
+injection
+\[
+          \SK(B_{k'})\longrightarrow H^4(k',\Z/2)
+\]
+is the line spanned by $(a)\cup(b)\cup(c)\cup(d)$.
+\end{lemma}
+\begin{proof}
+Write $H^i(E)=H^i(E,\Z/2)$ for any field here. For a biquaternion
+algebra $D$ over $E$ with Albert quadric $X$, Rost's theorem
+\cite[Theorem~2.7]{Gi}, \cite[Theorem~5.3]{Me} gives the exact sequence
+\[
+          0\longrightarrow \SK(D)\longrightarrow H^4(E)
+                      \longrightarrow H^4(E(X)).
+\]
 
-Modulo \eref{comm} collect the line factors by prime and write each
-pair as $h_\ell h_{\ell'}^{-1}$. The path in \lref{linepath} lifts
-to the spin group, so each pair has trivial class. Only the constant
-blocks remain. Lemma~\ref{lem:blocks} again gives at most two
-classes. The nontrivial class over $K$ maps to the nontrivial class
-over $K_0$ by Corollary~\ref{cor:nonzero}. This completes the proof
-of Theorem~\ref{thm:main}.\hfill$\square$
+Let $\gamma$ be in this kernel for $D=B_{k'}$. Consider a prime
+divisor of the torus with coordinates $a,b,c,d$. Its residue field
+$E$ has transcendence degree three over $\C$, so $H^4(E)=0$ by
+the cohomological dimension bound \cite{Se}.
+The completion of $k'$ at this divisor is isomorphic to $E((u))$ for
+a uniformizer $u$. Indeed one can lift a transcendence basis and
+then a separating primitive element by Hensel's lemma. All four
+coordinates are units, hence have the same square classes as their
+residues. Thus the completed algebra is obtained from the residue
+biquaternion $D_0$ over $E$.
 
+Rost's sequence gives $\SK(D_0)=1$, and
+$\SK(D_0\otimes_E E((u)))=1$ as well. For this last step apply
+\cite[Theorems~5.8 and 7.1]{Gi} to the \emph{isotropic} group
+$\SL_2(D_0)$, writing $D_0$ as a matrix algebra over its division
+representative if necessary. Its Whitehead group is the reduced
+Whitehead group on both sides, and a division algebra stays division
+over a Laurent series field by leading coefficients. Since
+$k'(X)$ embeds into $E((u))(X_{E((u))})$, the restriction of
+$\gamma$ lies in the indicated kernel over $E((u))$, which is zero.
+In particular $\gamma$ has zero residue at every such divisor.
 
-\clearpage
+For clarity, over $E_r=\C(x_1,\ldots,x_r)$ any class of $H^r(E_r)$
+unramified on the coordinate torus is a multiple of
+$(x_1)\cup\cdots\cup(x_r)$. Induct from $H^0(\C)=\Z/2$.
+In the last variable the only possible nonzero finite residue
+is at $x_r=0$, since the other primes have closures meeting the
+torus. Denote this residue by $\beta$. The Faddeev sequence
+\cite[Corollary~6.9.3]{GS} and $H^r(E_{r-1})=0$ give the class
+$\beta\cup(x_r)$. For $r\ge2$, at the extension of a torus divisor
+$v$ of the first $r-1$ coordinates the residue is
+$\partial_v\beta\cup(x_r)$ over the residue field with $x_r$
+adjoined. Taking its residue at $x_r=0$ gives $\partial_v\beta=0$.
+This proves the induction.
+
+The indicated symbol is nonzero by successive residues and vanishes
+over $k'(X)$. Indeed it is the cup product of the two quaternion
+classes. If neither algebra splits there, isotropy of the Albert
+form gives pure quaternions in the two algebras with the same
+nonzero norm. They generate a common quadratic field, so both
+symbols can be written with the same first slot $e$. The repeated
+factor $(e)\cup(e)=(e)\cup(-1)$ vanishes.
+\end{proof}
+
+The order also follows from Hazrat and Wadsworth
+\cite[Corollary~3.6(ii) and Theorem~5.7]{HW}. Give the four
+quaternion generators independent degrees in $\Z^4$. Their Laurent
+algebra is graded division, with each homogeneous component spanned
+by an invertible monomial. Its centre is
+$\C[a^{\pm1},b^{\pm1},c^{\pm1},d^{\pm1}]$, and its central
+localization is $B_{k'}$. The grading is totally ramified with
+degree-zero field $\C$ and value group quotient $(\Z/2)^4$.
+Their formula gives $\mu_4(\C)/\mu_2(\C)$. Under \eref{albert}
+the normalized volume $u_*$ of the first block is a primitive
+fourth root of unity, since it is central there and squares to $-1$.
+For the four-fold Pfister form attached to this central element
+see \cite[Example~17.23]{KMRT}. The additional issue here is
+survival of the class in the larger Levi.
+
+By \eref{albert} and \cite[Theorem~7.1]{Gi},
+$\Spin(\ph)(k')/R\simeq\SK(B_{k'})$.
+Proposition~\ref{prop:blocks} now bounds every quotient under
+consideration by two. The class of $u_*$ survives over each field
+by extension to $K_0$ or $K_\infty$. Thus both arrows of
+\pref{blocks} are isomorphisms, as are all the scalar extensions in
+Theorem~\ref{thm:main}. This also gives order two over
+$k'((t))$ and $k'((t^{-1}))$.
+
+\subsection{Monomial substitutions}
+
+\begin{cor}\label{cor:monomial}
+For any extension $F/K'$, dependence of the square classes
+of $a,b,c,d,t$ implies $W(G,F)=1$. Suppose $F=\C(x_1,\ldots,x_m)$
+and the embedding sends the five parameters to Laurent monomials
+times nonzero complex constants. Then $W(G,F)$ is cyclic of order
+two generated by the image of $u_*$ if the exponent matrix has
+rank five modulo two, and trivial otherwise.
+\end{cor}
+\begin{proof}
+In $\F_2^5$ the twelve diagonal coefficients of $q$ have labels
+$\mathcal D\times\F_2$. Each nonzero difference occurs on at least
+two disjoint pairs. Indeed $\mathcal D+\mathcal D=\F_2^4$ by the
+two complementary planes. For a nonzero first component use a pair
+realizing it, with both choices of the first label's last bit.
+For zero first component pair the two copies of each label.
+Thus any dependence produces two orthogonal hyperbolic planes,
+since $-1$ is a square. The corresponding split torus of $H$,
+together with $S$, gives split rank at least three in $G$. The
+table \cite[Theorem~3, type $E_7$]{PS} leaves only the split group
+and the indices of ranks three and four. All are rational by
+\cite[Theorem~6.1(1),(8)]{Gi}, so \eref{comparison} gives vanishing.
+
+In the monomial case square classes are read off from exponents
+modulo two by the coordinate valuations. Complete five independent
+rows to a basis modulo two and lift the resulting matrix to
+$\GL_m(\Z)$ by lifting elementary additions and swaps. Its rows
+define monomial coordinates $y_1,\ldots,y_m$ in which our parameters
+are $y_1,\ldots,y_5$ times squares. Rescale the first six coordinates
+of $q$ diagonally to remove the squares in $\ph$, and use the same
+rescaling in the second block with the extra scalar for $t$.
+This isometry identifies the two maps $j$ by conjugation, hence
+the Levis in \eref{levi}, and carries $u_*$ to the standard product
+up to the spin scalar $-1$. It suffices to identify the Levis
+because $W(G,F)\simeq L(F)/R$. Apply Theorem~\ref{thm:main} over
+$\C(y_1,\ldots,y_5)$ and then \cite[Theorem~5.8]{Gi} for the
+remaining independent variables.
+\end{proof}
+
+Independence alone does not suffice for arbitrary embeddings.
+Over $\C(x,y,c,d,t)$ put $a=x$, $b=(1-x)y^2$. The five classes
+are independent by valuations at $x,1-x,c,d,t$. Yet after removing
+squares the first three entries of $\ph$ represent zero on
+$(1-x,x,\iota)$, where $\iota^2=-1$. The two blocks again give
+two hyperbolic planes and $W=1$.
+
+\section{Weak approximation on curves}\label{sec:curves}
+
+Put $k_2=\C((a))((b))$, so $k=k_2((c))((d))$. Let $X$ be a smooth
+projective geometrically integral curve over $k_2$, and
+$f\in k_2(X)$ nonconstant. Put $F=k(X)$ and extend $G$ to $F$ by
+$t\mapsto f$. Write $q_f=\ph\perp-f\ph$.
+For a closed point $p$ of $X$ write $\deg p=[k_2(p):k_2]$.
+Such a point stays closed over $k$, since adjoining Laurent variables
+preserves a finite field extension and its degree. View
+\[
+       D_f=\{p\in X^{(1)}:\deg p\ \text{and}\ \ord_p f
+                                    \ \text{are both odd}\}
+\]
+as a set of closed points of $X_k$. Its cardinality is even, since
+it is congruent modulo two to $\deg\operatorname{div}(f)=0$.
+
+\begin{mainthm}\label{thm:curve}
+Among the completions $F_v$ at the closed points of $X_k$, precisely
+those with $v\in D_f$ have nontrivial $W(G,F_v)$. Each of these groups
+is cyclic of order two with generator $u_*$. Identifying them by
+this generator, one has
+\[
+ \overline{G(F)}=
+ \left\{(g_v)_v\in\prod_{v\in X_k^{(1)}} G(F_v)
+         \;\bigm|\; [g_v]_v=[g_w]_w\ \text{for all }v,w\in D_f\right\}
+\]
+in the product topology, where $[g_v]_v$ denotes the local Whitehead
+class. The index is $2^{|D_f|-1}$ if $D_f\ne\varnothing$, and one
+otherwise.
+\end{mainthm}
+
+For $X=\mathbb P^1$ and $f=t$ this gives index two. On the same
+line take $f=\prod_{j=1}^{2r}(t-\lambda_j)$ for distinct
+$\lambda_j\in k_2$ and $r\ge1$. The index is then $2^{2r-1}$.
+The issue is to compare the signs at \emph{different} zeros of $f$.
+After two reductions in the coefficient field, a single determinant
+will give the sign at every point of $D_f$.
+
+\subsection{Interchanging two reductions}
+
+Let $Y$ be $c$ or $d$, write $Z$ for the other one, and take
+$D=k_2((Z))$. In this subsection the same arguments apply with
+$a,b$ replaced by a pair of successive Laurent parameters over $\C$,
+and the three entries $a,b,ab$ permuted or multiplied by squares
+in $k_2^\times$. Indeed these changes identify the forms by
+a common change of coordinates in both blocks. For either order of $c,d$ the field $D((Y))$ with its form is
+thus a copy of the original Laurent model, up to a simultaneous
+permutation and rescaling of block coordinates. Such a change
+merely permutes the paired signs.
+
+Put $\mathcal A=D[[Y,T]]$ and use $q_T=\ph\perp-T\ph$.
+On each of $D((Y))((T))$ and $D((T))((Y))$ the twelve coefficients
+have distinct parities for the full valuation. As in \sref{signs},
+the final residues of the diagonal entries of an isometry are
+twelve signs, multiplicative under composition. Pair each coordinate
+of the first block with the corresponding one of the second, and
+multiply their signs. Denote the resulting six signs by
+$\sigma_{T,Y}$ when reducing first at $T$ and then at $Y$, and by
+$\sigma_{Y,T}$ in the opposite order. In particular
+$\sigma_{T,Y}=\delta_0$ on proper isometries with $t=T$.
+
+\begin{lemma}\label{lem:interchange}
+For a proper isometry $g$ of $q_T$ over $\operatorname{Frac}\mathcal A$
+with trivial spinor norm one has
+$\sigma_{T,Y}(g)=\sigma_{Y,T}(g)$.
+\end{lemma}
+\begin{proof}
+At $T$ the isometry is integral by \eref{blocks}. At $Y$ group
+the coefficients according to their $Y$-exponents $0,1$, writing
+$q_T=Q_0\perp YQ_1$. Both residue forms are anisotropic by the same
+parity test, so the column argument of \eref{blocks} gives
+integrality here too.
+
+Every other height-one prime of $\mathcal A$ has a distinguished
+generator $p\in D[[Y]][T]$ by Weierstrass preparation. It is monic,
+irreducible over $D((Y))$ and reduces modulo $Y$ to $T^{\deg p}$.
+By Weierstrass division the residue field at this prime is
+$\operatorname{Frac}(\mathcal A/(p))=D((Y))[T]/(p)$.
+Both local rings have uniformizer $p$. Thus we can use precisely the line matrices
+of \sref{lines} over $D((Y))(T)$ to remove the poles of $g$ there.
+Indeed the residue line in the length descent of \pref{iso} is
+defined over this very field, and the neighbor depends only on the
+line. Each matrix and its inverse have denominators in $T$ supported
+at $p$, and are integral at $Y,T$ by anisotropy. Hence they preserve
+the standard lattice at all the other height-one primes.
+
+Consequently $g=h g_0$, with $h$ a product of rational line matrices
+and $g_0\in\GL_{12}(\mathcal A)$ by normality. For $g_0$ the assertion
+follows by reducing the diagonal entries modulo $(Y,T)$ in either
+order. At each distinguished prime, $g_0$ has even spinor valuation
+by the unit-reflection argument of \lref{neighbor}. Since $g$ has
+trivial spinor norm, each prime occurs evenly in $h$. By
+\eref{lineclass}, $h$ has trivial spinor norm already over
+$D((Y))(T)$. Its reductions at $T=0$ are the identity. Thus
+$\sigma_{T,Y}(h)=\one$ and $\delta_\infty(h)=\one$ by \pref{iso}.
+
+It remains to relate the latter sign to reduction first at $Y$.
+Clear the denominators of $h$ by a product $P_0$ of the distinguished
+polynomials, of total degree $n$. The polynomial matrix $P_0h$
+has $Y$-integral coefficients by integrality at $Y$ (the valuation
+of a polynomial is the minimum of the coefficient valuations).
+Its degree is at most $n$ by integrality at infinity.
+The two diagonal blocks of the $Y$-reduction of $h$ are isometries
+of $Q_0,Q_1$ with Laurent polynomial entries in $T$, since
+$\bar P_0=T^n$. Each is integral at $T=0$ by the column argument,
+and each entry has degree at most zero at infinity. They are thus
+constant in $T$. Their diagonal entries are obtained by taking
+the coefficient of $T^n$ in the corresponding entries of $P_0h$
+and reducing modulo $Y$. By monicity this is also evaluation at
+infinity followed by reduction at $Y$. Exchanging the two $T$-blocks
+does not affect the paired signs. Hence
+$\sigma_{Y,T}(h)=\delta_\infty(h)=\one$.
+\end{proof}
+
+\subsection{Local classes and a common determinant}
+
+\begin{proof}[Proof of Theorem~\ref{thm:curve}]
+\lead{Local calculation}
+The residue field at any closed point of $X_k$ is finite over $k$,
+so its square class group has dimension four over $\F_2$.
+Indeed each of the four successive complete discrete valuations
+contributes one dimension by Hensel's lemma, with final residue
+field $\C$. If $\ord_v f$ is even, all five square classes can be
+represented by units. They are dependent, so Corollary~\ref{cor:monomial}
+gives vanishing.
+
+All zeros and poles come by base change from $X$. At such a point
+$p$ put $E=k_2(p)$. The coefficient field of the completion is
+$E((c))((d))$. Write $E=\C((u))((w))$ using a residue uniformizer
+$u$ and a uniformizer $w$ above $b$. Indeed its residue field is
+a finite extension of $\C((a))$, and a coefficient field lifting
+this extension can be chosen by Hensel's lemma. If the ramification
+index and residue degree above $b$ are $e,l$, the parity vectors of
+$a,b$ in $E$ are $(l,0),(j,e)$ for some $j$ modulo two, and
+$el=\deg p$. Thus for even degree there is again dependence.
+For odd degree $a,b,ab$ represent the three nonzero square classes
+of $E$.
+
+At $p\in D_f$ choose a local parameter $T$ over $E$ with
+$f=T h^2$, $h\in E((T))^\times$. For example, if $f=z^{2m+1}v$
+with $v$ a unit, take $T=zv$ and $h=z^m$. Scaling the second block
+by $h$ and changing the first three coordinates in both blocks as
+above identifies the Levi with the one in Theorem~\ref{thm:main}
+over $E((c))((d))((T))$. As in Corollary~\ref{cor:monomial} this
+preserves the lift of the volume up to sign. We transport classes
+via $W\simeq L/R$, so no identification of the ambient groups is
+needed. The local quotient has order two, and its class map on
+the Levi is the transported $\delta_0\circ\rho$. Indeed in the
+standard model the negative sign excludes elementary points by
+Corollary~\ref{cor:nonzero}, and multiplication by $u_*$ exchanges
+both signs and classes. This map is continuous, also on
+the group by projection on the open cell and translation.
+
+\lead{Reduction to spin points}
+If $D_f$ is empty we can pass directly to the closure argument below.
+Otherwise $q_f$ is anisotropic already at any point of $D_f$.
+Write $B=L/S=H/\langle\eta\rangle$. Since $S$ is split,
+$L(F)/R\simeq B(F)/R$. The torsor lifts on points and over the
+semilocal ring of two endpoints of a path, whose Picard group is
+zero. The endpoint discrepancies lie in the rational torus $S$.
+For the central cover $H\to B$ write $\partial$ for its boundary.
+The boundary of a point represented by $\ell\in L(F)$ is the
+multiplier of $\rho(\ell)$ modulo squares, by \eref{levi}.
+
+We use Gille's norm principle \cite[Proposition~II.1.3 and
+Theorem~II.3.2]{GN}. For a central isogeny onto a semisimple group
+$B$ with kernel $\mu_2$, the first result identifies the
+$R$-trivial part of the boundary image with $\partial(RB)$,
+and the second gives
+\begin{equation}\label{eq:norm}
+       N_{J/F}\partial(RB(J))\subset\partial(RB(F))
+                    \qquad ([J:F]<\infty).
+\end{equation}
+Over a field hyperbolizing $q_f$, choose six hyperbolic pairs.
+Multiplying the first vector in each pair by $s$ gives a proper
+similitude of multiplier $s$. Exchanging the roles in one pair
+changes the boundary $\theta$ by $[s]$, the spinor norm of the
+resulting hyperbolic dilation. By the Kummer argument on $\Gm$
+as in \lref{torus}, one of these families lifts over $\Gm$.
+Choose the lift taking $1$ to the identity.
+Projection to $B$ therefore realizes every square class as the
+boundary of an $R$-trivial point. Since $q_f$ has trivial
+discriminant and Clifford invariant, its multipliers modulo squares
+are generated by norms from hyperbolizing extensions
+\cite[Corollary~2.17]{PTW}. Thus \eref{norm} shows that every
+boundary lies in $\partial(RB(F))$. Adjusting by such a point
+gives a lift to $H(F)$. Consequently every global Whitehead class
+has a spin representative, by \eref{comparison} and the open cell.
+
+\lead{Two reductions}
+Let $g$ be the vector image of such a representative. Reduce it first at $d$ in the coefficient field,
+leaving the variable on $X$ generic. More explicitly, embed
+$F$ in $k_2((c))(X)((d))$ and write
+\[
+             q_f=Q_0\perp d Q_1,\qquad
+             Q_1=\langle1,c\rangle\otimes\langle1,-f\rangle.
+\]
+Both $Q_i$ are anisotropic over $k_2((c))(X)$, as is seen by
+completion at any $p\in D_f$ and the distinct value parities there.
+Thus we obtain diagonal reductions $A_0,A_1$ as in \eref{blocks}.
+Both are proper, and their spinor norms for $Q_0,Q_1$ multiply
+to one. Indeed the proof of \eref{spin} applies unchanged to
+unequal blocks with scale $d$, giving the extra factor
+$[d]^{(1-\det A_1)/2}$. Hence
+$g'=\diag(A_0,A_1)$ is a proper isometry of trivial spinor norm
+also if we put $d$ \emph{inside} $c$, working over
+$k_2((d))((c))(X)$. Its entries belong to $k_2((c))(X)$.
+
+We verify that this operation preserves the paired signs at every
+$p\in D_f$. Expand at the chosen $T$ and rescale the second
+$T$-block as in the local calculation. The matrix is defined over
+\[
+                 \operatorname{Frac}(E((c))[[d,T]]) .
+\]
+Indeed the coefficient field $k$ and the expansion of $k_2(X)$
+are both contained in this fraction field, inside the completion
+at $p$. Reduction first at $d$ gives exactly the expansions of
+$A_0,A_1$ in the same coordinates. To see compatibility, the
+residue embedding $k_2((c))(X)\hookrightarrow E((c))((T))$
+is injective. In a finite sum of functions on $X$ with coefficients
+in $k$, the first nonzero coefficient in $d$ therefore remains
+nonzero after expansion. Taking quotients gives compatibility
+for every entry. The rescaling by $h$ is independent of $d$.
+In these coordinates \lref{interchange} gives
+\[
+ \sigma_{T,d}(g)=\sigma_{d,T}(g)=\sigma_{d,T}(g')
+                            =\sigma_{T,d}(g').
+\]
+The middle equality uses the common $d$-reduction. Only now do
+we move $d$ inside $c$ for $g'$. Its diagonal residues are
+unchanged since its entries are independent of $d$.
+
+Repeat the interchange with $Y=c$ on $g'$, now over
+$\operatorname{Frac}(E((d))[[c,T]])$. The same reasoning applies,
+using $k_2((d))(X)\hookrightarrow E((d))((T))$.
+The $c$-reduction respects the previous $d$-blocks. In the block
+with both exponents one the only coefficient of $\ph$ is $cd$.
+Consequently the two coordinates with this label give a single
+isometry
+\[
+                B_*\in\OO(\langle1,-f\rangle)(k_2(X))
+\]
+obtained by the two generic reductions, independently of $p$. Indeed $A_1$
+has entries in $k_2((c))(X)$, so its $c$-reduction is defined
+over $k_2(X)$.
+After the change $f=T h^2$ the product of the two residual signs
+on this plane is $\det B_*$, by triangular reduction at $T$.
+All six paired signs agree at $p$ since the original isometry lifts.
+Thus $\det B_*$ gives the local class at every $p\in D_f$.
+
+\lead{The closure}
+The displayed condition in the theorem is closed and holds globally.
+Conversely remove a single diagonal copy of $u_*$ if necessary
+to make all local classes trivial. For any finite set of places,
+write the resulting points as words in $U^-,U^+$ by
+\cite[Fact~4.3(2)]{Gi}, even where the parabolics cease to be
+minimal. Concatenate the words, inserting identity parameters at
+the other places. Weak approximation for the affine coordinates
+of these radicals gives one word over $F$ as close as desired
+at all chosen places. This works also for $D_f=\varnothing$.
+Taking the inverse image of the diagonal in the product of the
+local quotients proves the index formula. In particular $1,u_*$
+realize the whole diagonal whenever $D_f$ is nonempty.
+\end{proof}
+
+For a general comparison of weak approximation with localization
+of $R$-classes see Sawant \cite[Theorem~5.1 and Corollary~5.2]{Sa}.
+Here the approximation of elementary words is enough once the
+diagonal image has been determined. This computation concerns
+the image of localization. It does not require injectivity over
+a general curve.
+
+\begin{cor}\label{cor:linecriterion}
+For $X=\mathbb P^1_{k_2}$ the following conditions are equivalent.
+\begin{gather*}
+ D_f\ne\varnothing,\qquad
+ (a)\cup(b)\cup(f)\ne0\ \text{in }H^3(k_2(X),\Z/2),\\
+ q_f\ \text{anisotropic over }F,\qquad W(G,F)\ne1.
+\end{gather*}
+If the only points of odd order are two rational points,
+$W(G,F)$ has order two.
+\end{cor}
+\begin{proof}
+At a point of $D_f$ the symbol has residue $(a)\cup(b)$ over an
+odd-degree extension of $k_2$. This class is nonzero by successive
+residues over $k_2$ and restriction followed by corestriction. Anisotropy and nonvanishing follow at the same
+completion from the proof of Theorem~\ref{thm:curve}.
+
+If $D_f$ is empty, the symbol has zero residue everywhere.
+At a point of odd order and even degree this follows from dependence
+of $a,b$ in the residue square classes and $(-1)=0$. The Faddeev
+sequence \cite[Corollary~6.9.3]{GS} and $H^3(k_2,\Z/2)=0$ give
+the vanishing of the symbol.
+
+We can see isotropy directly by factoring polynomials in a quaternion
+algebra. Write $k_2(X)=k_2(s)$ and $A=(a,b)_{k_2}$, a division algebra.
+Every monic irreducible $p(s)$ of odd order in $f$ splits $A$ over
+its residue field by the same dependence. Thus $A[s]/(p)$ is a matrix
+algebra. Lift a nonzero proper right ideal to $A[s]$. By Euclidean
+division in the central variable $s$ the inverse image is generated
+by a monic polynomial $P$. Hence $p=PQ$ with both factors monic
+of positive degree. Their reduced norms are monic of positive degree
+and multiply to $p^2$, so each is $p$. Constants are also reduced
+norms, since $a,b$ generate the square classes and $-1$ is a square.
+Factoring $f$ now shows that it is a reduced norm over $k_2(s)$.
+
+Multiplication by an element of norm $f$ identifies the quaternion
+norm form with its multiple by $f$. Thus its tensor product with
+$\langle1,-f\rangle$ is hyperbolic. It contains the six-dimensional
+subform $\langle a,b,ab\rangle\otimes\langle1,-f\rangle$ of $q_f$.
+This subspace meets a maximal isotropic four-space in dimension
+at least two. The rank argument of Corollary~\ref{cor:monomial}
+gives $W(G,F)=1$.
+
+For two rational points as in the statement choose a coordinate $s$ with zero and pole the
+two given points. Then $f/s$ has even divisor, so $f=b_0 s h^2$
+with $b_0\in k_2^\times$ and $h\in k_2(s)^\times$ by
+$\operatorname{Pic}^0(\mathbb P^1)=0$. Scale the second block by
+$h$ and use Theorem~\ref{thm:main} with coordinate $b_0s$.
+\end{proof}
+
+All the results above with ground field $\C$ hold with any
+algebraically closed field of characteristic zero in its place.
+The proofs use algebraic closedness for the final residue field,
+roots of constants and the cohomological dimension bound.
+
 \section{Other exceptional indices}\label{sec:other}
 
 For comparison we record the following conclusions for simply connected
@@ -1091,32 +1645,22 @@ Work over a characteristic-zero field $F$ with diagram extension
 $D/F$ quadratic. By \cite[Theorem~3, type \({}^2E_6\)]{PS} and
 \cite[\S27]{KMRT} the derived Levi is $M=\SU(A,\sigma)$ for a
 degree-six central simple $D$-algebra with unitary involution.
-The middle Tits algebra is split. Over $D$ this gives $3[A]=0$,
-so the index is one or three. Chernousov and Merkurjev
-\cite[Corollaries~5.6 and 6.7]{CMU} give $M(F)/R=1$ for square-free
-index. Indeed, one may first add a hyperbolic plane to the hermitian
-space over the division representative. Corollary~6.7 gives stable
-birational invariance under this change, and Corollary~5.6 applies
-in the isotropic case.
+The simple root at the circled vertex $2$ restricts to the
+negative of the middle fundamental weight of $A_5$. Its Tits class
+vanishes by \cite[Theorem~2]{PS}. Over $D$ this gives $3[A]=0$,
+so the index is one or three. Since the index is square-free,
+Chernousov and Merkurjev \cite[Corollary~5.6]{CMU} give $M(F)/R=1$.
 
-The circled vertex is $2$. The central cocharacter in the simple
+The central cocharacter in the simple
 coroot basis is $(1,2,2,3,2,1)$, primitive and invariant under the
 diagram action. As in \sref{cover}, its coefficient at $2$ gives
-$M\cap S=\mu_2$ for the maximal split torus $S$. Write $B=L/S=M/\mu_2$. The open cell gives
-$G(F)/R\simeq L(F)/R$, since it generates on points and a path
-between Levi points projects to $L$ on the open set containing
-its endpoints. Also $L(F)/R\simeq B(F)/R$. Indeed $S$ is split
-and the torsor lifts on points and over the semilocal ring of the
-two endpoints, whose Picard group is zero. The endpoint discrepancies
-lie in the rational torus $S$.
+$M\cap S=\mu_2$ for the maximal split torus $S$. Write $B=L/S=M/\mu_2$.
+The open cell and the split torus argument in \sref{curves} give
+$G(F)/R\simeq L(F)/R\simeq B(F)/R$.
 
 For $E/F$ write $\partial_E:B(E)\to E^\times/E^{\times2}$ for the
-central boundary and put $D_R(E)=\partial_E(RB(E))$. By Gille's
-norm principle \cite[II.1.3 and Theorem~II.3.2]{GN},
-\[
-                     N_{E/F}D_R(E)\subset D_R(F)
-                      \qquad ([E:F]<\infty).
-\]
+central boundary and put $D_R(E)=\partial_E(RB(E))$. Then
+$N_{E/F}D_R(E)\subset D_R(F)$ for finite $E/F$ by \eref{norm}.
 If every boundary belongs to $D_R(F)$, each point of $B(F)$ can be
 multiplied by an $R$-trivial point so that it lifts to $M(F)$. Then
 $M(F)/R=1$ gives the desired conclusion. It suffices to establish
@@ -1134,7 +1678,8 @@ hermitian form $h=\langle b_1,\ldots,b_6\rangle$. The quadratic form
 \]
 has trivial signed discriminant and Clifford invariant, since its
 degree-two invariant is the class $(d,-\prod b_i)$ of the middle
-Tits algebra. The group of unitary similitudes with multiplier $a$
+Tits algebra, the discriminant algebra of the involution
+\cite[\S\S10, 27]{KMRT}. The group of unitary similitudes with multiplier $a$
 and determinant $a^3$ maps onto $B$ with scalar kernel $\Gm$.
 Indeed geometrically such a similitude is $\sqrt a$ times an element
 of $\SU(h)$. Hilbert 90 gives surjectivity on points, and the same
@@ -1158,15 +1703,17 @@ This proves the required inclusion and completes the deduction.
 The accompanying program \texttt{verify.py} enumerates the $126$
 roots in the chosen numbering, checks the central cocharacter and
 the parity calculation \eref{parity}, and enumerates the diagonal
-signs in dimension twelve. Over $\F_{1009}[t]$ it checks the
+signs in dimension twelve. It also counts the disjoint pairs for
+each of the $31$ differences in Corollary~\ref{cor:monomial}. Over $\F_{1009}[t]$ it checks the
 polynomial Gram identities for $16$ graph and $8$ line matrices in
 degrees one through four. It compares the unmixed graphs with
 \eref{square}, checks the eight line reductions at infinity and makes
 $400$ spinor-norm comparisons by reflection factorization. It also
-tests the $30$ ordered pairs in Example~\ref{ex:jump}. The finite
+tests the $30$ ordered pairs in Example~\ref{ex:jump} and the
+product lifting at both places. The finite
 field forms do not have the anisotropy of the Laurent series forms.
 These computations check formulas on examples. The arguments for
-specialization, the two-place identity and elementary generation
+specialization, the two-place identity and approximation on curves
 are mathematical proofs in the preceding sections.
 
 \section*{Author contributions and use of AI}
@@ -1180,6 +1727,11 @@ Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical 
 A.~Borel and J.~Tits,
 \href{https://www.numdam.org/item/PMIHES_1965__27__55_0/}{Groupes r\'eductifs},
 \emph{Publ. Math. Inst. Hautes \'Etudes Sci.} \textbf{27} (1965), 55--151.
+
+\bibitem[Ce]{Ce}
+K.~\v{C}esnavi\v{c}ius,
+\href{https://arxiv.org/abs/2611.27803v1}{Kneser--Tits over fields of cohomological dimension $\le 2$},
+with an appendix by A.~Bouthier and F.~Scavia, arXiv:2611.27803 (2026).
 
 \bibitem[CM1]{CMU}
 V.~Chernousov and A.~Merkurjev,
@@ -1211,6 +1763,21 @@ P.~Gille,
 \href{https://www.numdam.org/item/AST_2009__326__39_0/}{Le probl\`eme de Kneser--Tits},
 \emph{Ast\'erisque} \textbf{326} (2009), Exp.~983, 39--81.
 
+\bibitem[Gi3]{G15}
+P.~Gille,
+\href{https://doi.org/10.7146/math.scand.a-21160}{Construction de vari\'et\'es de groupes exceptionnels non $k$-rationnelles},
+\emph{Math. Scand.} \textbf{116} (2015), no.~2, 182--221.
+
+\bibitem[GS]{GS}
+P.~Gille and T.~Szamuely,
+\emph{Central Simple Algebras and Galois Cohomology},
+Cambridge Stud. Adv. Math. \textbf{101}, Cambridge University Press, 2006.
+
+\bibitem[HW]{HW}
+R.~Hazrat and A.~R.~Wadsworth,
+\href{https://doi.org/10.1007/s11856-011-0045-1}{$\SK$ of graded division algebras},
+\emph{Israel J. Math.} \textbf{183} (2011), 117--163.
+
 \bibitem[KMRT]{KMRT}
 M.-A.~Knus, A.~Merkurjev, M.~Rost and J.-P.~Tignol,
 \href{https://doi.org/10.1090/coll/044}{\emph{The Book of Involutions}},
@@ -1220,6 +1787,11 @@ Amer. Math. Soc. Colloq. Publ. \textbf{44}, Providence, RI, 1998.
 T.~Y.~Lam,
 \href{https://doi.org/10.1090/gsm/067}{\emph{Introduction to Quadratic Forms over Fields}},
 Grad. Stud. Math. \textbf{67}, Amer. Math. Soc., Providence, RI, 2005.
+
+\bibitem[Me]{Me}
+A.~Merkurjev,
+\href{https://doi.org/10.1515/crll.1999.508.127}{Invariants of algebraic groups},
+\emph{J. Reine Angew. Math.} \textbf{508} (1999), 127--156.
 
 \bibitem[PTW]{PTW}
 R.~Parimala, J.-P.~Tignol and R.~M.~Weiss,
@@ -1235,5 +1807,14 @@ preprint (2026), \href{https://doi.org/10.5281/zenodo.25723419}{doi:10.5281/zeno
 V.~Petrov and A.~Stavrova,
 \href{https://doi.org/10.1007/s00031-010-9112-7}{The Tits indices over semilocal rings},
 \emph{Transform. Groups} \textbf{16} (2011), no.~1, 193--217.
+
+\bibitem[Sa]{Sa}
+A.~Sawant,
+\href{https://arxiv.org/abs/2612.19010v1}{Retract rationality, $R$-equivalence and weak approximation in semisimple simply connected groups},
+arXiv:2612.19010 (2026).
+
+\bibitem[Se]{Se}
+J.-P.~Serre, \emph{Galois Cohomology}, Springer Monogr. Math.,
+Springer, Berlin, 2002.
 \end{thebibliography}
 \end{document}

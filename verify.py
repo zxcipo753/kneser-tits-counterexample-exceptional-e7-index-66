@@ -51,6 +51,17 @@ def valuations():
     check(stable == [0], "six square classes have a translation symmetry")
     full = labels + [l ^ 16 for l in labels]
     check(len(set(full)) == 12, "valuation parities for q")
+    # Every nonzero difference gives disjoint pairs of coordinates.
+    check({i ^ j for i in labels for j in labels} == set(range(16)),
+          "the six labels do not add up to all four-bit classes")
+    multiplicities = []
+    for v in range(1, 32):
+        pairs = [(i, j) for i in full for j in full if i < j and i ^ j == v]
+        check(len({i for pair in pairs for i in pair}) == 2*len(pairs),
+              "pairs in a fixed direction must be disjoint")
+        multiplicities.append(len(pairs))
+    check(multiplicities == [2]*15 + [6] + [2]*15, "difference counts")
+    print("31 nonzero differences: 30 with two disjoint pairs, one with six")
     # With -1 a square the second Witt invariant is the sum of wedges.
     for i in range(5):
         for j in range(i):
@@ -397,6 +408,19 @@ def negative_test():
     print(f"{count} negative controls: spinor norm detects the two-coordinate jump")
 
 
+def two_local_lifts():
+    """Exact Laurent exponents of the four slopes in Example 4.3."""
+    labels = [(1, 0, 0, 0), (0, 1, 0, 0), (1, 1, 0, 0),
+              (0, 0, 1, 0), (0, 0, 0, 1), (0, 0, 1, 1)]
+    pairs = [(0, 1), (0, 2), (0, 3), (4, 5)]
+    slopes = [tuple(y-x for x, y in zip(labels[i], labels[j])) for i, j in pairs]
+    check(len(set(slopes)) == 4, "spinor polynomial needs four simple roots")
+    check(tuple(map(sum, zip(*slopes))) == (-2, 2, 2, 0), "leading square")
+    jump = reduce(xor, ((1 << i) ^ (1 << j) for i, j in pairs), 0)
+    check(jump == 63, "four factors must change all six signs")
+    print("Four slopes: distinct zeros, leading square and six-sign jump OK")
+
+
 def specialize(cols, tau, den=ONE):
     inv = pow(at(den, tau), -1, P)
     return transpose([[at(x, tau)*inv % P for x in col] for col in cols])
@@ -471,6 +495,7 @@ def main():
     valuations()
     matrix_examples()
     negative_test()
+    two_local_lifts()
     print("PASS. Finite algebra checks only. The field and group arguments require proof review.")
 
 

@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Please cite the accompanying preprint when using the manuscript or the verification program."
 type: software
 title: "A Kneser–Tits counterexample of index E_{7,1}^{66} in characteristic zero"
-version: "1.0.0"
-date-released: "2026-12-29"
+version: "1.0.1"
+date-released: "2026-12-28"
 authors:
   - family-names: "Peng"
     given-names: "Qian"
@@ -20,3 +20,4 @@ keywords:
   - "R-equivalence"
   - "Quadratic forms"
   - "Half-spin groups"
+  - "Weak approximation"
