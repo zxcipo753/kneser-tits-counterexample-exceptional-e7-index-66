@@ -1,7 +1,7 @@
 # A Kneser–Tits counterexample of index $E_{7,1}^{66}$ in characteristic zero
 
 Qian Peng (corresponding author, qianpeng@student.unimelb.edu.au) and Peiwei Wu  
-December 28, 2026
+December 29, 2026
 
 [Manuscript source](main.tex) · [Finite checks](verify.py) · [Citation](CITATION.cff)
 
