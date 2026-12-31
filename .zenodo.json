@@ -1,7 +1,7 @@
 {
   "upload_type": "publication",
   "publication_type": "preprint",
-  "title": "A Kneser–Tits counterexample in characteristic zero for a simply connected group of index E_{7,1}^{66}",
+  "title": "A Kneser–Tits counterexample of index E_{7,1}^{66} in characteristic zero",
   "version": "1.1.0",
   "publication_date": "2026-12-29",
   "license": "cc-by-4.0",
@@ -15,7 +15,7 @@
       "orcid": "0009-0008-3096-1669"
     }
   ],
-  "description": "<p>First released on 2026-12-29 (v1 DOI: 10.5281/zenodo.25724583). We construct a simply connected group of Tits index E<sub>7,1</sub><sup>66</sup> with split Tits algebras over ℂ(a,b,c,d,t). Its Whitehead group is cyclic of order two. For k = ℂ((a))((b))((c))((d)), extension to k(t) and completion at zero or infinity preserve the quotient and its explicit Clifford generator.</p><p>Modifications of quadratic lattices give an identity between two residue signs in the Levi. Equality of the two local classes characterizes the closure of the rational points in the product over all closed points of the projective line over k.</p><p>This revision computes the entire quotient over the five-variable rational field, adds an independent norm-family proof of the multiplier portion of Theorem B together with an explicit nonsquare graph multiplier, determines the lifting orientation, and gives a criterion for survival under monomial substitutions. It also computes the closure after a nonconstant substitution on a smooth projective geometrically integral curve over ℂ((a))((b)), extended to k. The local classes must agree at the points of odd degree where the substituted function has odd order. This condition suffices, and the indices of the closures are unbounded.</p>",
+  "description": "<p>First released on 2026-12-29 (v1 DOI: 10.5281/zenodo.25724583, determining the Whitehead groups over k(t) and k((t)) and exhibiting a class of order two over ℂ(a,b,c,d,t)); expanded on 2026-12-30 to determine the entire quotient over ℂ(a,b,c,d,t) and the closure of rational points over curves. The manuscript of 2026-12-31 adds a second proof of the multiplier step in the two-place identity using quadratic norms and an explicit example of an isotropic graph with nonsquare multiplier.</p><p>Let k = ℂ((a))((b))((c))((d)). We construct a simply connected group G of Tits index E<sub>7,1</sub><sup>66</sup> with split Tits algebras over ℂ(a,b,c,d,t). Its Whitehead group is cyclic of order two. Extension of scalars to k(t) and completion at zero or infinity induce isomorphisms on Whitehead groups. A normalized Clifford product generates each quotient.</p><p>The proof compares residue signs at zero and infinity for proper similitudes that lift to the Levi. Modifications of quadratic lattices determine the lifting orientation of maximal isotropic graphs. For embeddings into rational function fields by Laurent monomials, the nonzero class survives precisely when the five exponent vectors are independent modulo two.</p><p>Let X be a smooth projective geometrically integral curve over k<sub>2</sub> = ℂ((a))((b)), and replace t by a nonconstant function f in k<sub>2</sub>(X). Among the completions of k(X) at closed points of X<sub>k</sub>, the nontrivial local Whitehead groups occur precisely at the odd-degree points of X where f has odd order. The closure of G(k(X)) in the product of the local groups consists exactly of the tuples whose Whitehead classes agree at these points. If there are n such points, the index is 2<sup>n−1</sup> for n &gt; 0 and one for n = 0. These indices are unbounded even on the projective line.</p>",
   "language": "eng",
   "keywords": [
     "Kneser–Tits problem",
@@ -31,6 +31,17 @@
       "identifier": "10.5281/zenodo.25724517",
       "relation": "cites",
       "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25727676",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/zxcipo753/kneser-tits-counterexample-exceptional-e7-index-66",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
     }
   ]
 }

@@ -1,7 +1,7 @@
-# A Kneser–Tits counterexample in characteristic zero for a simply connected group of index $E_{7,1}^{66}$
+# A Kneser–Tits counterexample of index $E_{7,1}^{66}$ in characteristic zero
 
 Qian Peng (corresponding author, qianpeng@student.unimelb.edu.au) and Peiwei Wu  
-December 29, 2026
+December 29, 2026; expanded December 31, 2026
 
 [Manuscript source](main.tex) · [Finite checks](verify.py) · [Citation](CITATION.cff)
 
@@ -38,7 +38,7 @@ Theorem C determines the nontrivial local quotients over $X_k$ and the image of 
 
 ## Related results
 
-The [first release](https://doi.org/10.5281/zenodo.25724583) computed the quotient over $K$ and $K_0$ and proved that the displayed class has order two over $K'$. The present manuscript computes the whole quotient over $K'$, determines the lifting orientation, and gives the monomial criterion and the closure formula on curves.
+The [first release](https://doi.org/10.5281/zenodo.25724583) (December 29, 2026) computed the quotient over $K$ and $K_0$ and proved that the displayed class has order two over $K'$. The expansion of December 30, 2026 computed the whole quotient over $K'$, determined the lifting orientation, and established the monomial criterion and the closure formula on curves. The manuscript of December 31, 2026 adds a second proof of the multiplier step in Theorem B via quadratic norms and an explicit example of an isotropic graph with nonsquare multiplier.
 
 The [companion paper on type $E_8$](https://doi.org/10.5281/zenodo.25724517) proves two rank-one counterexamples and vanishing for $E_{7,1}^{66}$ in characteristic different from two when $\operatorname{cd}_2\le 3$. Its Theorem B includes the unitary case recalled in Appendix A.
 
