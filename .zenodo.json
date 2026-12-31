@@ -1,9 +1,10 @@
 {
   "upload_type": "publication",
   "publication_type": "preprint",
-  "title": "A Kneser–Tits counterexample of index E_{7,1}^{66} in characteristic zero",
-  "version": "1.0.2",
+  "title": "A Kneser–Tits counterexample in characteristic zero for a simply connected group of index E_{7,1}^{66}",
+  "version": "1.1.0",
   "publication_date": "2026-12-29",
+  "license": "cc-by-4.0",
   "creators": [
     {
       "name": "Peng, Qian",
@@ -14,7 +15,7 @@
       "orcid": "0009-0008-3096-1669"
     }
   ],
-  "description": "<p>We construct a simply connected group of Tits index E<sub>7,1</sub><sup>66</sup> with split Tits algebras over ℂ(a,b,c,d,t). Its Whitehead group is cyclic of order two. For k = ℂ((a))((b))((c))((d)), extension to k(t) and completion at zero or infinity preserve the quotient and its explicit Clifford generator.</p><p>Modifications of quadratic lattices give an identity between two residue signs in the Levi. Equality of the two local classes characterizes the closure of the rational points in the product over all closed points of the projective line over k.</p><p>This revision computes the entire quotient over the five-variable rational field, determines the lifting orientation, and gives a criterion for survival under monomial substitutions. It also computes the closure after a nonconstant substitution on a smooth projective geometrically integral curve over ℂ((a))((b)), extended to k. The local classes must agree at the points of odd degree where the substituted function has odd order. This condition suffices, and the indices of the closures are unbounded.</p>",
+  "description": "<p>First released on 2026-12-29 (v1 DOI: 10.5281/zenodo.25724583). We construct a simply connected group of Tits index E<sub>7,1</sub><sup>66</sup> with split Tits algebras over ℂ(a,b,c,d,t). Its Whitehead group is cyclic of order two. For k = ℂ((a))((b))((c))((d)), extension to k(t) and completion at zero or infinity preserve the quotient and its explicit Clifford generator.</p><p>Modifications of quadratic lattices give an identity between two residue signs in the Levi. Equality of the two local classes characterizes the closure of the rational points in the product over all closed points of the projective line over k.</p><p>This revision computes the entire quotient over the five-variable rational field, adds an independent norm-family proof of the multiplier portion of Theorem B together with an explicit nonsquare graph multiplier, determines the lifting orientation, and gives a criterion for survival under monomial substitutions. It also computes the closure after a nonconstant substitution on a smooth projective geometrically integral curve over ℂ((a))((b)), extended to k. The local classes must agree at the points of odd degree where the substituted function has odd order. This condition suffices, and the indices of the closures are unbounded.</p>",
   "language": "eng",
   "keywords": [
     "Kneser–Tits problem",
@@ -27,7 +28,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.25723419",
+      "identifier": "10.5281/zenodo.25724517",
       "relation": "cites",
       "scheme": "doi"
     }

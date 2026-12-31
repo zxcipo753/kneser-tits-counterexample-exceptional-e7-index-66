@@ -1,4 +1,4 @@
-# A Kneser–Tits counterexample of index $E_{7,1}^{66}$ in characteristic zero
+# A Kneser–Tits counterexample in characteristic zero for a simply connected group of index $E_{7,1}^{66}$
 
 Qian Peng (corresponding author, qianpeng@student.unimelb.edu.au) and Peiwei Wu  
 December 29, 2026
@@ -25,22 +25,22 @@ The normalized product $(abcd)^{-1}e_1e_2e_3e_4e_5e_6$ generates each group. In 
 
 Let $X$ be a smooth projective geometrically integral curve over $k_2=\mathbb C((a))((b))$. Put $F=k(X)$ and substitute a nonconstant function $f\in k_2(X)$ for $t$. Let $D_f$ consist of the closed points of $X$ at which both the degree over $k_2$ and the order of $f$ are odd.
 
-Theorem C determines the nontrivial local quotients over $X_k$ and the image of global points in their product. They are copies of $\mathbb Z/2$ indexed by $D_f$, and the image is diagonal. If $D_f$ has $n>0$ points the closure of $G(F)$ has index $2^{n-1}$. If $D_f$ is empty weak approximation holds. On the projective line, Corollary 10.2 shows that $W(G,F)$ is nontrivial exactly when $D_f$ is nonempty. The closure formula does not require a computation of the kernel of localization.
+Theorem C determines the nontrivial local quotients over $X_k$ and the image of global points in their product. They are copies of $\mathbb Z/2$ indexed by $D_f$, and the image is diagonal. If $D_f$ has $n>0$ points the closure of $G(F)$ has index $2^{n-1}$. If $D_f$ is empty weak approximation holds. On the projective line, Corollary 10.5 shows that $W(G,F)$ is nontrivial exactly when $D_f$ is nonempty. The closure formula does not require a computation of the kernel of localization.
 
 ## Reading the proof
 
-- Sections 2–4 define the six signs and identify the double cover of the proper similitude group in the Levi. Lemma 4.2 determines the lifting choice. Example 4.3 exhibits a jump without lifting.
-- Sections 5–7 interpolate lattice modifications. To deform a maximal isotropic graph, one varies both the graph and the prime defined by its multiplier.
-- Theorem B compares the two signs for rational Levi points. Corollary 8.1 excludes elementary generation of the Clifford product by simultaneous approximation.
+- Sections 2–4 define the six paired signs and identify the double cover of the proper similitude group in the Levi. Lemma 4.2 and the Clifford calculation following it identify the lifting orientation. In Example 4.3 a product of four plane isometries reverses all six signs between zero and infinity. It admits spin lifts over $K_0$ and $K_\infty$. Four simple zeros of its spinor norm representative obstruct a lift over $K$.
+- Sections 5–7 interpolate lattice modifications. At a pole, a vector of maximal pole order gives an isotropic line after rescaling and reduction. The line's contribution to the comparison of signs depends only on the prime. For a maximal isotropic graph, the prime varies with the multiplier of its defining map.
+- Theorem B compares the two signs for rational Levi points. A second proof uses quadratic norms to remove the multiplier. Proposition 7.1 also determines which graphs lift and constructs paths for them. Corollary 8.1 excludes elementary generation of the Clifford product by simultaneous approximation.
 - Proposition 9.1 reduces the quotient to a six-dimensional spin group. Lemma 9.2 computes the image in fourth cohomology by residues. Corollary 9.3 gives a rank criterion for monomial embeddings and is followed by a counterexample for general embeddings.
-- Theorem C in Section 10 computes the closure over curves. Lemma 10.1 interchanges two reductions by removing poles on a formal surface. The generic reductions in $d$ and $c$ leave a binary isometry whose determinant gives all the local classes.
-- Section 11 compares five vanishing results, including the two outer rank-one indices of $E_6$ and its inner rank-two index with superscript 28.
+- Theorem C in Section 10 computes the closure over curves. Lemma 10.1 interchanges two reductions by removing poles on a formal surface. Lemmas 10.2 and 10.3 determine the local groups and give global spin representatives when $D_f$ is nonempty. Lemma 10.4 recovers all the local classes on $D_f$ from one binary determinant.
+- Appendix A compares five vanishing results, including the two outer rank-one indices of $E_6$ and its inner rank-two index with superscript 28.
 
-## Versions and related results
+## Related results
 
-The [first release](https://doi.org/10.5281/zenodo.25724583) computed the quotient over $K$ and $K_0$ and proved that the displayed class has order two over $K'$. The source revision 1.1.0 determines the whole quotient over $K'$ and adds the orientation calculation, the substitution criterion and the closure formula on curves. The PDF in the first release covers the original results only. Build this revision from the source below.
+The [first release](https://doi.org/10.5281/zenodo.25724583) computed the quotient over $K$ and $K_0$ and proved that the displayed class has order two over $K'$. The present manuscript computes the whole quotient over $K'$, determines the lifting orientation, and gives the monomial criterion and the closure formula on curves.
 
-The [companion paper on type $E_8$](https://doi.org/10.5281/zenodo.25723419) proves two rank-one counterexamples and vanishing for $E_{7,1}^{66}$ in characteristic different from two when $\operatorname{cd}_2\le 3$. Its Theorem B includes the unitary case recalled in Section 11.
+The [companion paper on type $E_8$](https://doi.org/10.5281/zenodo.25724517) proves two rank-one counterexamples and vanishing for $E_{7,1}^{66}$ in characteristic different from two when $\operatorname{cd}_2\le 3$. Its Theorem B includes the unitary case recalled in Appendix A.
 
 Theorem C of the [subsequent paper on characteristic two and minimal transcendence degrees](https://doi.org/10.5281/zenodo.25727676) gives a general comparison with the reduced Whitehead group of a division biquaternion algebra. Combined with [Hazrat and Wadsworth, Corollary 3.6(ii) and Theorem 5.7](https://doi.org/10.1007/s11856-011-0045-1), that comparison also gives the order over $K'$. The proof here proceeds independently through the two-place identity and residues.
 
@@ -55,10 +55,11 @@ OMP_NUM_THREADS=1 tectonic main.tex
 
 | Calculation | Scope |
 | --- | --- |
-| Root datum | 126 roots, the grading at vertex 1 and the central involution |
+| Root datum | 126 roots, the grading at vertex 1, the highest coroot paired with the simple roots, and the values $(1,-1,-1)$ of $\omega_2,\omega_3,\omega_7$ on $\zeta(-1)$ |
 | Valuation parities | Six value classes, their translation stabilizer, Clifford invariant parity, all 31 nonzero differences and 4,096 diagonal sign patterns |
 | Lattice interpolation | Polynomial Gram identities over $\mathbb F_{1009}[t]$ in degrees 1 through 4 for 16 graph and 8 line matrices |
 | Reductions and spinor norms | Eight square endpoint comparisons with equation (7.3), eight line reductions at infinity and 400 specialized spinor-norm comparisons |
-| Negative controls | The 30 ordered pairs in Example 4.3 and the four-factor product that lifts at both places |
+| Separate test for $p=t-11$ | One more line matrix and two graph matrices over $\mathbb F_{1009}[t]$. At $t=1$ the line and the graph ratio have the character of $p(1)/p(0)$, opposite to that of $p(1)$. The relative spinor norm of the line at infinity is nonsquare. |
+| Reflection products | The 30 ordered pairs in Example 4.3 and the four factors whose product lifts at zero and infinity |
 
-The finite field examples test polynomial identities. They do not reproduce the anisotropy of the Laurent series forms. The proofs of interpolation in arbitrary degree, specialization in a moving family, the two-place identity, the quotient calculation and weak approximation are in the manuscript.
+Section 3 proves the identification of the central involution with $j(-I_6)$ and the Clifford descent. The finite field examples test polynomial identities. They do not reproduce the anisotropy of the Laurent series forms. The proofs of interpolation in arbitrary degree, specialization in a moving family, the two-place identity, the quotient calculation and weak approximation are in the manuscript.

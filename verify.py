@@ -490,10 +490,45 @@ def matrix_examples():
     print(f"{tests} specialized spinor-norm comparisons OK (both square classes)")
 
 
+def nonsquare_constant():
+    """Distinguish p(1)/p(0) from p(1) in (6.1) and in the graph ratio."""
+    p = poly([-11, 1])
+    check(pow(p[0], (P-1)//2, P) == P-1, "need nonsquare constant")
+    check(pow(at(p, 1), (P-1)//2, P) == 1, "need square numerator")
+    expected = pow(at(p, 1)*pow(p[0], -1, P), (P-1)//2, P)
+    check(expected == P-1, "need nonsquare normalized value")
+
+    # Three binary similitudes of multiplier 11 on the indicated pairs of D.
+    T = [[() for _ in range(6)] for _ in range(6)]
+    for i, j, a, b, c in ((0, 3, 1, -5, 2),
+                          (1, 2, 3, -2, 1),
+                          (4, 5, 43, -30, 6)):
+        check((a*a-b*c) % P == 11 and (D[i]*b+D[j]*c) % P == 0,
+              "binary similitude at t=11")
+        T[i][i] = T[j][j] = poly([a])
+        T[i][j], T[j][i] = poly([b]), poly([c])
+
+    line, _ = interpolate(p, line_conditions(T, p, 0), True)
+    line_at_infinity(line, p)
+    check(spinor_symbol(specialize(line, 1, p), 1) == expected,
+          "missing constant factor in line class")
+
+    left, _ = interpolate(p, graph_conditions(T, p), False)
+    TR = [row[:] for row in T]
+    for row in TR:
+        row[0] = scale(row[0], -1)
+    right, _ = interpolate(p, graph_conditions(TR, p), False)
+    ratio = solve(specialize(left, 1), specialize(right, 1))
+    check(spinor_symbol(ratio, 1) == expected, "graph ratio constant factor")
+    print("t-11: line and graph ratio at t=1 and relative spinor norm "
+          "of the line at infinity all nonsquare OK")
+
+
 def main():
     root_data()
     valuations()
     matrix_examples()
+    nonsquare_constant()
     negative_test()
     two_local_lifts()
     print("PASS. Finite algebra checks only. The field and group arguments require proof review.")
