@@ -63,3 +63,13 @@ OMP_NUM_THREADS=1 tectonic main.tex
 | Reflection products | The 30 ordered pairs in Example 4.3 and the four factors whose product lifts at zero and infinity |
 
 Section 3 proves the identification of the central involution with $j(-I_6)$ and the Clifford descent. The finite field examples test polynomial identities. They do not reproduce the anisotropy of the Laurent series forms. The proofs of interpolation in arbitrary degree, specialization in a moving family, the two-place identity, the quotient calculation and weak approximation are in the manuscript.
+
+## Formalization in Lean 4
+
+The companion archive `kneser-tits-e7-index66-lean4-v112.tar.gz` formalizes Lemma 6.1 together with conditional subclaims and auxiliary algebraic lemmas for nineteen other numbered results in the paper. Theorems A through C and the remaining full results remain proved in the manuscript.
+
+Because the archive uses a flat directory layout containing its own `README.md` and `SCOPE.md`, unpack it into a dedicated subdirectory to avoid overwriting files in this repository:
+
+~~~sh
+mkdir -p lean4 && tar -xzf kneser-tits-e7-index66-lean4-v112.tar.gz -C lean4 && (cd lean4 && shasum -a 256 -c SHA256SUMS && python3 -W error -IB audit.py && python3 -W error -IBO audit.py)
+~~~

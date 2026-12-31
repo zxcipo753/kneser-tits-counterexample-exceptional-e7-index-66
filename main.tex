@@ -2175,8 +2175,17 @@ specialization in families, the two-place identity, the quotient
 calculation and weak approximation are given in the text.
 \par\end{samepage}
 
+\section*{Formalization}
+A companion Lean~4 archive (\nolinkurl{kneser-tits-e7-index66-lean4-v112.tar.gz}) formalizes Lemma~\ref{lem:neighbor} together with conditional subclaims and auxiliary algebraic lemmas for nineteen other numbered results in the paper. Theorems~A--C and the remaining full results are not formalized in Lean~4 and rely on the proofs in this manuscript. Because the archive uses a flat layout containing its own \texttt{README.md} and \texttt{SCOPE.md}, extract it into a fresh subdirectory and run the bundled checks there:
+\begin{quote}\scriptsize\ttfamily
+mkdir -p lean4\\
+tar -xzf kneser-tits-e7-index66-lean4-v112.tar.gz -C lean4\\
+(cd lean4 \&\& shasum -a 256 -c SHA256SUMS \&\& python3 -W error -IB audit.py \&\&\\
+\quad python3 -W error -IBO audit.py)
+\end{quote}
+
 \section*{Author contributions and use of AI}
-Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean 4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.
 
 
 \begin{thebibliography}{KMRT}

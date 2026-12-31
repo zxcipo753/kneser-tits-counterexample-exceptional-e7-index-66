@@ -2,7 +2,7 @@
   "upload_type": "publication",
   "publication_type": "preprint",
   "title": "A Kneser–Tits counterexample of index E_{7,1}^{66} in characteristic zero",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "publication_date": "2026-12-29",
   "license": "cc-by-4.0",
   "creators": [
@@ -15,7 +15,7 @@
       "orcid": "0009-0008-3096-1669"
     }
   ],
-  "description": "<p>First released on 2026-12-29 (v1 DOI: 10.5281/zenodo.25724583, determining the Whitehead groups over k(t) and k((t)) and exhibiting a class of order two over ℂ(a,b,c,d,t)); expanded on 2026-12-30 to determine the entire quotient over ℂ(a,b,c,d,t) and the closure of rational points over curves. The manuscript of 2026-12-31 adds a second proof of the multiplier step in the two-place identity using quadratic norms and an explicit example of an isotropic graph with nonsquare multiplier.</p><p>Let k = ℂ((a))((b))((c))((d)). We construct a simply connected group G of Tits index E<sub>7,1</sub><sup>66</sup> with split Tits algebras over ℂ(a,b,c,d,t). Its Whitehead group is cyclic of order two. Extension of scalars to k(t) and completion at zero or infinity induce isomorphisms on Whitehead groups. A normalized Clifford product generates each quotient.</p><p>The proof compares residue signs at zero and infinity for proper similitudes that lift to the Levi. Modifications of quadratic lattices determine the lifting orientation of maximal isotropic graphs. For embeddings into rational function fields by Laurent monomials, the nonzero class survives precisely when the five exponent vectors are independent modulo two.</p><p>Let X be a smooth projective geometrically integral curve over k<sub>2</sub> = ℂ((a))((b)), and replace t by a nonconstant function f in k<sub>2</sub>(X). Among the completions of k(X) at closed points of X<sub>k</sub>, the nontrivial local Whitehead groups occur precisely at the odd-degree points of X where f has odd order. The closure of G(k(X)) in the product of the local groups consists exactly of the tuples whose Whitehead classes agree at these points. If there are n such points, the index is 2<sup>n−1</sup> for n &gt; 0 and one for n = 0. These indices are unbounded even on the projective line.</p>",
+  "description": "<p>First released on 2026-12-29 (v1 DOI: 10.5281/zenodo.25724583, determining the Whitehead groups over k(t) and k((t)) and exhibiting a class of order two over ℂ(a,b,c,d,t)); expanded on 2026-12-30 to determine the entire quotient over ℂ(a,b,c,d,t) and the closure of rational points over curves. The manuscript of 2026-12-31 adds a second proof of the multiplier step in the two-place identity using quadratic norms and an explicit example of an isotropic graph with nonsquare multiplier.</p><p>Let k = ℂ((a))((b))((c))((d)). We construct a simply connected group G of Tits index E<sub>7,1</sub><sup>66</sup> with split Tits algebras over ℂ(a,b,c,d,t). Its Whitehead group is cyclic of order two. Extension of scalars to k(t) and completion at zero or infinity induce isomorphisms on Whitehead groups. A normalized Clifford product generates each quotient.</p><p>The proof compares residue signs at zero and infinity for proper similitudes that lift to the Levi. Modifications of quadratic lattices determine the lifting orientation of maximal isotropic graphs. For embeddings into rational function fields by Laurent monomials, the nonzero class survives precisely when the five exponent vectors are independent modulo two.</p><p>Let X be a smooth projective geometrically integral curve over k<sub>2</sub> = ℂ((a))((b)), and replace t by a nonconstant function f in k<sub>2</sub>(X). Among the completions of k(X) at closed points of X<sub>k</sub>, the nontrivial local Whitehead groups occur precisely at the odd-degree points of X where f has odd order. The closure of G(k(X)) in the product of the local groups consists exactly of the tuples whose Whitehead classes agree at these points. If there are n such points, the index is 2<sup>n−1</sup> for n &gt; 0 and one for n = 0. These indices are unbounded even on the projective line.</p><p>The companion Lean 4 archive formalizes Lemma 6.1 together with conditional subclaims and auxiliary algebraic lemmas for nineteen other numbered results; Theorems A through C and the remaining full results remain proved in the manuscript.</p>",
   "language": "eng",
   "keywords": [
     "Kneser–Tits problem",
@@ -28,20 +28,22 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.25724517",
-      "relation": "cites",
-      "scheme": "doi"
-    },
-    {
-      "identifier": "10.5281/zenodo.25727676",
-      "relation": "cites",
-      "scheme": "doi"
-    },
-    {
       "identifier": "https://github.com/zxcipo753/kneser-tits-counterexample-exceptional-e7-index-66",
-      "relation": "isSupplementTo",
       "scheme": "url",
+      "relation": "isSupplementedBy",
       "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25724580",
+      "scheme": "doi",
+      "relation": "isVersionOf",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.25848050",
+      "scheme": "doi",
+      "relation": "isNewVersionOf",
+      "resource_type": "publication-preprint"
     }
   ]
 }
