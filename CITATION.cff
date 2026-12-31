@@ -2,7 +2,7 @@ cff-version: "1.2.0"
 message: "Please cite the accompanying preprint when using the manuscript or the verification program."
 type: software
 title: "A Kneser–Tits counterexample of index E_{7,1}^{66} in characteristic zero"
-version: "1.1.0"
+version: "1.1.1"
 date-released: "2026-12-29"
 authors:
   - family-names: "Peng"
